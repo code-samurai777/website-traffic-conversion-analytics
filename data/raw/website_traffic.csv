@@ -1,0 +1,1001 @@
+date,traffic_source,medium,device_type,country,landing_page,sessions,page_views,bounce_rate,avg_session_duration,conversions,revenue
+2025-11-24,google,cpc,mobile,United States,/new-arrivals,42,66,36.68,240.31,1,103.88
+2025-05-23,email,email,desktop,United States,/products/electronics,42,180,39.5,219.35,0,0.0
+2025-03-05,referral,referral,mobile,United States,/sale,62,202,33.86,158.2,2,173.25
+2025-07-09,facebook,social,mobile,South Korea,/sale,63,133,44.05,181.07,5,276.32
+2025-10-18,youtube,cpc,mobile,India,/cart,59,101,34.06,329.67,11,2222.4
+2025-05-09,referral,referral,desktop,United States,/cart,39,78,18.16,658.34,13,2308.34
+2025-02-27,pinterest,social,mobile,United States,/products/accessories,11,18,36.77,164.14,0,0.0
+2025-05-16,instagram,cpc,tablet,Mexico,/blog,94,150,76.37,41.41,0,0.0
+2025-10-29,direct,(none),mobile,Australia,/,268,623,45.9,280.84,7,822.06
+2025-01-28,bing,organic,mobile,France,/blog/buying-guides,14,21,72.15,70.59,0,0.0
+2025-10-09,google,cpc,tablet,Netherlands,/account/login,52,130,51.98,74.7,0,0.0
+2025-08-21,google,cpc,tablet,Sweden,/products/home-garden,49,96,33.93,198.92,2,224.86
+2025-04-06,google,organic,desktop,United States,/,88,150,49.13,165.19,2,147.71
+2025-08-23,facebook,cpc,mobile,Germany,/products/accessories,23,65,39.68,210.88,0,0.0
+2025-06-04,direct,(none),desktop,Canada,/checkout,290,550,29.85,371.74,53,8155.24
+2025-08-29,google,cpc,mobile,Japan,/contact,16,50,49.05,293.33,0,0.0
+2025-12-14,referral,referral,tablet,United States,/account/login,23,67,70.42,54.57,0,0.0
+2025-08-12,direct,(none),mobile,Canada,/products,10,35,52.93,97.8,0,0.0
+2025-06-19,direct,(none),desktop,United Kingdom,/products,94,271,40.51,369.21,4,286.61
+2025-10-24,direct,(none),mobile,India,/products,213,1001,36.58,310.03,11,1540.3
+2025-12-23,facebook,social,mobile,Germany,/,134,470,57.63,70.0,2,239.61
+2025-08-15,direct,(none),desktop,Canada,/cart,122,228,30.32,368.94,14,1117.62
+2025-10-27,tiktok,social,desktop,Brazil,/products/electronics,47,148,56.12,232.76,1,173.88
+2025-07-19,facebook,social,desktop,France,/about,128,318,54.74,70.35,1,41.99
+2025-04-19,instagram,cpc,desktop,United Kingdom,/blog,40,72,56.56,102.66,0,0.0
+2025-01-21,twitter,social,mobile,United States,/,21,37,49.65,251.47,0,0.0
+2025-02-28,email,email,tablet,United States,/,127,417,54.52,165.87,5,330.37
+2025-09-17,direct,(none),desktop,Japan,/,259,487,48.04,253.98,7,1217.44
+2025-08-19,google,cpc,desktop,Australia,/products,226,782,36.46,339.7,10,622.88
+2025-05-05,facebook,social,mobile,Canada,/products,89,271,45.93,395.8,3,225.11
+2025-09-26,direct,(none),desktop,United States,/products/electronics,14,33,31.36,433.93,0,0.0
+2025-02-22,youtube,cpc,mobile,India,/,8,29,40.6,271.61,0,0.0
+2025-10-16,tiktok,social,tablet,United States,/blog,79,176,77.27,157.34,0,0.0
+2025-11-09,tiktok,social,tablet,United States,/products,23,62,40.74,128.32,0,0.0
+2025-08-21,google,organic,tablet,Brazil,/sale,135,278,32.93,298.16,12,2264.07
+2025-04-28,tiktok,social,tablet,Australia,/products,100,426,55.15,181.16,1,79.75
+2025-12-10,google,organic,mobile,Australia,/products,218,933,35.21,398.51,11,1768.62
+2025-09-06,google,cpc,desktop,United States,/,15,59,46.54,308.04,0,0.0
+2025-09-18,bing,cpc,desktop,UAE,/products,66,169,48.66,156.42,2,199.86
+2025-01-02,google,cpc,desktop,Canada,/sale,163,469,36.38,147.16,15,1349.15
+2025-08-14,google,cpc,mobile,United States,/contact,29,77,72.12,84.98,0,0.0
+2025-10-01,facebook,social,desktop,Spain,/products/clothing,15,40,40.55,457.65,0,0.0
+2025-02-21,facebook,social,mobile,United States,/products,80,246,45.3,184.43,2,322.41
+2025-04-29,instagram,cpc,mobile,Australia,/cart,39,98,27.22,562.04,6,974.78
+2025-12-25,google,cpc,mobile,United States,/contact,243,732,55.49,169.83,3,525.21
+2025-12-04,bing,organic,desktop,Italy,/sale,50,120,47.74,203.88,1,244.34
+2025-07-07,instagram,cpc,desktop,United States,/blog/style-tips,44,72,83.89,180.11,0,0.0
+2025-07-23,tiktok,cpc,mobile,United Kingdom,/products,61,189,45.39,333.59,2,381.22
+2025-11-28,google,cpc,tablet,United Kingdom,/products/electronics,21,101,43.51,165.53,1,350.46
+2025-03-21,linkedin,social,desktop,Germany,/checkout,32,65,34.01,205.09,7,1316.11
+2025-11-25,direct,(none),mobile,United Kingdom,/gift-cards,62,103,63.43,180.45,0,0.0
+2025-03-17,email,email,mobile,UAE,/gift-cards,69,241,39.86,189.56,2,39.53
+2025-08-04,instagram,social,mobile,Brazil,/products/home-garden,60,165,36.22,285.05,3,209.1
+2025-09-09,bing,cpc,mobile,United States,/sale,10,30,46.33,173.72,0,0.0
+2025-08-09,google,cpc,mobile,Germany,/contact,194,710,52.76,174.11,2,139.57
+2025-03-20,bing,cpc,mobile,Netherlands,/,18,43,42.33,267.5,0,0.0
+2025-12-07,tiktok,cpc,desktop,France,/account/login,42,123,44.45,127.05,0,0.0
+2025-07-08,google,cpc,desktop,Japan,/about,184,532,54.36,154.02,0,0.0
+2025-06-08,pinterest,social,mobile,Spain,/products/accessories,52,87,56.66,131.56,0,0.0
+2025-06-09,twitter,social,tablet,United States,/blog,7,14,76.83,71.07,0,0.0
+2025-08-09,google,cpc,desktop,India,/sale,89,135,30.28,163.88,4,614.51
+2025-12-09,email,email,mobile,France,/products/clothing,24,110,49.17,142.48,0,0.0
+2025-11-13,instagram,cpc,mobile,Netherlands,/products,54,192,41.11,177.99,1,182.77
+2025-06-28,facebook,social,desktop,United States,/,73,229,59.29,163.98,1,208.52
+2025-11-22,referral,referral,desktop,Germany,/,11,38,43.8,215.44,0,0.0
+2025-07-08,email,email,desktop,UAE,/,180,699,36.03,242.91,4,643.34
+2025-02-13,instagram,social,mobile,Australia,/gift-cards,69,208,50.23,166.17,1,38.19
+2025-06-21,google,organic,desktop,United Kingdom,/products,220,493,52.92,192.73,4,196.53
+2025-12-26,email,email,desktop,India,/products/electronics,80,211,42.16,150.94,5,1791.49
+2025-03-09,direct,(none),mobile,Netherlands,/blog,194,343,78.24,72.71,1,101.45
+2025-08-29,linkedin,social,mobile,South Korea,/gift-cards,60,205,65.14,74.31,0,0.0
+2025-11-06,google,cpc,mobile,India,/products/electronics,192,871,42.18,373.38,8,1103.4
+2025-01-15,facebook,cpc,desktop,Germany,/blog/buying-guides,13,29,65.4,62.55,0,0.0
+2025-03-18,instagram,cpc,mobile,United States,/products,33,107,43.87,275.33,1,48.12
+2025-08-08,google,cpc,mobile,United Kingdom,/sale,214,357,43.64,197.61,16,3289.46
+2025-11-20,google,organic,mobile,Brazil,/products/clothing,61,130,36.78,438.58,1,58.83
+2025-01-25,youtube,cpc,mobile,Brazil,/products/clothing,52,219,45.56,309.04,1,185.17
+2025-02-10,facebook,cpc,desktop,United Kingdom,/,118,226,52.54,142.23,2,268.66
+2025-12-10,direct,(none),desktop,France,/,72,186,40.9,190.54,2,70.83
+2025-07-09,facebook,cpc,desktop,Canada,/products/electronics,80,166,50.42,217.98,1,343.82
+2025-09-09,google,organic,desktop,India,/cart,36,106,28.36,498.59,6,993.94
+2025-05-02,email,email,mobile,Canada,/products/clothing,38,145,43.73,307.97,2,355.65
+2025-12-15,instagram,social,desktop,Brazil,/sale,28,45,28.83,276.8,2,288.45
+2025-02-10,google,cpc,tablet,United States,/sale,166,515,40.86,325.5,11,534.03
+2025-11-25,tiktok,cpc,mobile,Japan,/products/electronics,12,48,48.54,377.12,0,0.0
+2025-06-26,referral,referral,desktop,India,/,38,80,42.26,253.84,0,0.0
+2025-03-23,email,email,mobile,United States,/gift-cards,132,488,52.26,118.58,1,24.8
+2025-11-02,linkedin,cpc,mobile,United States,/,26,86,47.75,148.66,0,0.0
+2025-02-07,facebook,social,desktop,United States,/gift-cards,32,55,52.85,104.84,0,0.0
+2025-11-05,instagram,social,mobile,United States,/products,69,232,46.2,196.48,2,197.07
+2025-09-30,instagram,cpc,mobile,United States,/products,56,210,52.89,168.47,2,396.71
+2025-10-26,instagram,cpc,mobile,Australia,/,29,66,55.9,188.08,0,0.0
+2025-02-01,bing,organic,desktop,Sweden,/products/clothing,48,120,38.56,385.67,2,237.53
+2025-05-07,google,cpc,mobile,UAE,/products,190,498,41.32,353.25,4,596.63
+2025-05-29,google,cpc,mobile,Mexico,/sale,75,213,44.95,246.71,4,489.16
+2025-02-21,bing,organic,mobile,Canada,/checkout,53,131,29.12,384.01,6,1092.92
+2025-08-02,linkedin,social,tablet,United States,/blog/style-tips,64,92,82.75,71.82,0,0.0
+2025-06-21,google,cpc,desktop,India,/checkout,126,341,29.62,517.04,25,3545.02
+2025-12-27,email,email,desktop,South Korea,/products/electronics,72,247,54.72,213.34,4,1718.43
+2025-09-27,facebook,social,mobile,Mexico,/,158,448,65.73,123.32,3,227.47
+2025-10-16,google,cpc,desktop,United Kingdom,/,232,390,52.51,59.04,8,979.03
+2025-08-18,youtube,cpc,mobile,Australia,/sale,80,292,53.39,196.81,5,918.96
+2025-04-28,google,cpc,mobile,United States,/contact,18,63,51.83,52.35,0,0.0
+2025-01-18,facebook,social,desktop,United States,/blog,113,167,61.72,257.28,0,0.0
+2025-11-03,email,email,mobile,Spain,/gift-cards,61,154,45.23,283.8,0,0.0
+2025-10-12,instagram,cpc,tablet,Australia,/blog,92,160,68.8,234.22,1,256.48
+2025-10-15,facebook,social,desktop,United States,/products,97,462,38.66,217.6,4,792.68
+2025-09-03,google,cpc,mobile,Italy,/products,199,468,44.94,207.73,9,939.83
+2025-04-15,facebook,social,mobile,Spain,/blog,71,136,83.16,99.94,0,0.0
+2025-12-17,facebook,social,tablet,Germany,/products/clothing,95,238,51.79,65.29,4,790.94
+2025-04-29,google,organic,mobile,India,/products/electronics,173,692,46.03,262.55,5,2299.57
+2025-02-24,pinterest,social,mobile,Germany,/products,46,128,42.95,405.86,2,468.38
+2025-01-17,google,cpc,mobile,India,/sale,40,103,44.58,232.04,1,266.06
+2025-09-01,google,organic,desktop,United States,/products/home-garden,64,146,44.68,339.23,1,136.43
+2025-07-19,bing,cpc,mobile,France,/blog/buying-guides,11,20,60.36,152.4,0,0.0
+2025-07-23,tiktok,cpc,mobile,United States,/gift-cards,32,76,76.96,28.57,0,0.0
+2025-05-07,bing,organic,mobile,United Kingdom,/blog,20,43,60.22,136.01,0,0.0
+2025-04-06,facebook,social,desktop,United Kingdom,/,179,413,46.62,325.28,5,801.23
+2025-09-10,google,organic,mobile,India,/products/clothing,102,281,50.0,78.69,5,712.78
+2025-11-01,google,cpc,desktop,Australia,/products/clothing,132,379,42.28,194.79,7,480.76
+2025-12-29,google,cpc,desktop,United States,/about,191,588,39.68,278.81,4,893.11
+2025-12-21,facebook,cpc,desktop,United Kingdom,/cart,24,44,24.0,606.34,8,703.47
+2025-07-11,facebook,social,desktop,India,/products,119,386,40.55,220.08,2,229.86
+2025-12-23,instagram,social,mobile,Japan,/,97,339,57.58,99.65,1,156.78
+2025-11-19,google,cpc,desktop,United Kingdom,/new-arrivals,169,551,38.23,302.18,2,269.09
+2025-08-23,google,cpc,desktop,Canada,/sale,157,372,40.43,276.5,9,390.12
+2025-04-06,instagram,social,desktop,India,/,92,356,39.88,240.4,2,241.7
+2025-08-16,instagram,social,desktop,Brazil,/products,36,103,44.14,280.51,1,89.06
+2025-07-07,instagram,social,desktop,India,/products,17,67,51.87,121.49,0,0.0
+2025-03-02,email,email,mobile,France,/new-arrivals,132,243,41.09,187.7,3,257.17
+2025-09-21,referral,referral,mobile,France,/products/electronics,8,39,38.64,374.69,0,0.0
+2025-12-13,facebook,cpc,desktop,United States,/products/electronics,26,120,46.56,266.31,0,0.0
+2025-01-02,youtube,social,desktop,India,/sale,75,187,45.62,180.72,2,260.5
+2025-06-25,linkedin,social,mobile,Germany,/blog/style-tips,3,4,70.24,59.36,0,0.0
+2025-11-29,facebook,social,mobile,United Kingdom,/,22,49,51.6,121.52,0,0.0
+2025-04-26,instagram,cpc,mobile,Australia,/blog/buying-guides,91,124,71.42,79.69,0,0.0
+2025-03-10,direct,(none),mobile,Canada,/sale,151,306,52.46,82.59,11,676.05
+2025-12-20,google,cpc,desktop,United States,/sale,275,951,30.98,160.27,20,3649.43
+2025-08-05,bing,organic,desktop,Canada,/,13,26,48.41,258.57,0,0.0
+2025-12-15,direct,(none),desktop,France,/about,66,170,48.13,177.32,1,93.31
+2025-12-29,google,organic,mobile,Singapore,/products/home-garden,52,126,56.77,222.07,1,158.1
+2025-11-18,google,cpc,desktop,United States,/about,98,336,65.77,67.3,1,82.3
+2025-01-24,instagram,cpc,tablet,United States,/account/login,73,256,60.87,87.24,1,128.09
+2025-10-20,facebook,social,desktop,United States,/products,18,39,44.13,262.67,0,0.0
+2025-10-16,email,email,mobile,Canada,/products/clothing,144,616,33.8,252.27,12,574.07
+2025-09-24,facebook,social,mobile,France,/products/accessories,39,120,51.82,127.06,1,68.92
+2025-06-17,facebook,social,mobile,South Korea,/,37,70,56.24,96.25,0,0.0
+2025-03-03,google,cpc,mobile,Australia,/sale,321,600,52.79,94.83,23,4411.88
+2025-06-19,google,cpc,mobile,Mexico,/products/clothing,137,286,37.18,232.0,2,128.66
+2025-10-09,instagram,social,mobile,United States,/,45,157,64.86,131.68,0,0.0
+2025-10-17,instagram,cpc,mobile,United States,/products/accessories,38,62,48.3,388.16,1,56.19
+2025-01-29,email,email,desktop,UAE,/products/electronics,48,141,38.97,332.55,2,1055.64
+2025-09-10,instagram,social,mobile,United States,/products,5,17,55.75,216.72,0,0.0
+2025-06-15,google,organic,desktop,Mexico,/blog,232,300,74.86,71.31,4,471.69
+2025-10-15,bing,cpc,mobile,Canada,/,55,122,39.85,312.69,1,86.4
+2025-06-12,pinterest,social,desktop,United States,/products/clothing,48,130,34.2,160.39,2,264.8
+2025-05-08,bing,cpc,mobile,United States,/,63,160,50.88,106.3,1,186.93
+2025-12-18,google,cpc,mobile,Netherlands,/products,76,368,37.75,324.23,1,139.79
+2025-01-16,facebook,social,mobile,Spain,/,105,207,62.49,85.63,0,0.0
+2025-10-20,instagram,cpc,mobile,United Kingdom,/products/electronics,87,337,35.25,427.6,1,324.68
+2025-12-05,google,cpc,desktop,United States,/cart,58,109,19.52,332.7,15,1702.41
+2025-09-15,direct,(none),mobile,France,/,91,165,63.45,144.08,1,121.91
+2025-02-04,google,cpc,mobile,United Kingdom,/products,244,1127,49.67,233.02,9,1668.62
+2025-11-08,instagram,social,mobile,United States,/sale,8,29,30.13,193.11,0,0.0
+2025-06-05,facebook,social,desktop,Australia,/account/login,38,127,64.89,140.75,0,0.0
+2025-08-15,google,cpc,desktop,France,/contact,160,266,58.38,167.08,2,144.38
+2025-01-30,google,cpc,mobile,United Kingdom,/,282,702,55.0,116.92,10,1215.29
+2025-04-24,direct,(none),mobile,United Kingdom,/,191,595,38.22,176.36,7,1010.19
+2025-07-23,direct,(none),desktop,Australia,/about,167,504,41.94,115.96,4,708.99
+2025-06-02,google,cpc,desktop,Italy,/blog/buying-guides,124,258,74.66,62.82,0,0.0
+2025-12-29,referral,referral,mobile,France,/new-arrivals,89,282,55.67,181.47,1,32.75
+2025-05-13,twitter,social,tablet,Italy,/sale,36,120,46.36,173.51,2,297.81
+2025-11-14,google,organic,desktop,Spain,/products/electronics,105,479,35.01,332.5,4,1283.28
+2025-11-21,google,cpc,mobile,Brazil,/,190,655,49.56,219.35,1,244.55
+2025-06-14,twitter,social,mobile,United States,/new-arrivals,39,92,38.69,141.76,1,68.7
+2025-09-24,direct,(none),mobile,Australia,/,141,269,57.38,197.73,1,44.13
+2025-03-05,facebook,social,desktop,United Kingdom,/sale,20,35,28.9,217.08,0,0.0
+2025-12-26,google,cpc,desktop,United States,/products/electronics,189,731,40.47,292.92,6,1746.64
+2025-03-24,google,cpc,tablet,Australia,/products/clothing,10,20,34.91,449.99,0,0.0
+2025-05-12,direct,(none),tablet,United States,/products/clothing,218,550,39.87,321.21,10,522.28
+2025-07-25,facebook,social,mobile,United Kingdom,/about,47,83,65.97,112.4,0,0.0
+2025-10-19,bing,organic,desktop,Brazil,/sale,21,78,26.58,183.71,1,162.95
+2025-10-17,google,cpc,desktop,India,/new-arrivals,48,129,56.55,72.3,1,63.81
+2025-03-22,instagram,cpc,desktop,Spain,/,61,99,51.08,85.25,1,163.66
+2025-09-13,facebook,cpc,tablet,France,/,122,350,64.85,134.35,2,254.5
+2025-04-25,youtube,cpc,desktop,Germany,/products/clothing,52,121,35.54,427.18,1,137.63
+2025-01-24,linkedin,cpc,mobile,France,/new-arrivals,16,31,40.24,306.14,0,0.0
+2025-06-23,google,cpc,mobile,Germany,/sale,301,795,43.46,284.05,23,3374.61
+2025-12-26,instagram,cpc,desktop,South Korea,/sale,38,89,49.53,339.58,1,124.7
+2025-03-01,email,email,desktop,South Korea,/new-arrivals,116,177,34.26,113.27,1,264.84
+2025-12-16,google,organic,desktop,United States,/blog,115,153,77.18,134.25,0,0.0
+2025-12-23,google,cpc,mobile,United Kingdom,/products/electronics,151,326,40.55,246.1,7,1530.45
+2025-02-08,google,organic,desktop,United States,/,173,625,46.66,109.99,6,1050.49
+2025-12-29,facebook,cpc,tablet,Canada,/blog,111,211,75.11,77.99,1,127.71
+2025-11-29,google,cpc,mobile,United States,/sale,106,339,53.68,131.04,5,899.81
+2025-04-09,facebook,cpc,tablet,United States,/account/login,141,214,41.19,206.05,0,0.0
+2025-10-03,email,email,desktop,South Korea,/blog,11,17,56.63,191.21,0,0.0
+2025-07-18,instagram,cpc,mobile,United States,/sale,4,12,44.44,332.01,0,0.0
+2025-12-18,facebook,cpc,mobile,Mexico,/products/electronics,126,311,60.85,172.59,4,1781.15
+2025-10-12,google,organic,mobile,Canada,/products/home-garden,88,178,51.0,203.09,1,57.06
+2025-12-10,email,email,desktop,South Korea,/gift-cards,133,422,40.03,245.15,4,227.39
+2025-09-06,instagram,cpc,desktop,United States,/products/accessories,54,123,47.8,204.33,1,44.84
+2025-08-17,facebook,social,mobile,United States,/sale,109,201,41.2,104.66,7,373.51
+2025-08-30,direct,(none),mobile,United States,/blog,44,79,70.91,159.57,0,0.0
+2025-03-26,twitter,social,mobile,United States,/checkout,19,49,25.05,295.25,2,172.18
+2025-08-29,pinterest,social,mobile,Germany,/,90,196,53.75,106.78,1,99.34
+2025-05-09,facebook,cpc,desktop,United Kingdom,/contact,149,225,69.92,127.18,0,0.0
+2025-03-18,google,cpc,desktop,Japan,/sale,249,793,39.77,202.72,12,1811.19
+2025-05-26,tiktok,social,mobile,Sweden,/contact,31,110,66.08,148.95,0,0.0
+2025-12-18,facebook,social,desktop,United States,/products/electronics,28,99,54.07,105.0,0,0.0
+2025-09-30,instagram,social,mobile,Germany,/cart,3,8,32.07,173.49,0,0.0
+2025-09-04,email,email,mobile,Japan,/cart,30,64,35.96,392.3,5,659.7
+2025-06-11,facebook,cpc,mobile,Germany,/products,113,417,61.99,154.16,2,319.22
+2025-12-28,facebook,cpc,desktop,Germany,/blog,42,78,84.71,34.17,0,0.0
+2025-02-16,email,email,tablet,India,/,112,178,61.84,156.74,2,369.91
+2025-04-14,youtube,cpc,mobile,Brazil,/products/home-garden,30,91,43.61,143.96,0,0.0
+2025-12-09,facebook,social,mobile,United States,/new-arrivals,176,629,76.54,80.64,1,211.82
+2025-05-14,google,cpc,mobile,United States,/products,215,761,48.62,255.6,6,685.99
+2025-07-15,direct,(none),desktop,United States,/products,150,615,37.18,345.38,5,313.27
+2025-04-08,instagram,social,mobile,United States,/products,28,126,44.02,165.88,1,58.05
+2025-01-22,youtube,cpc,desktop,India,/gift-cards,85,231,69.38,92.04,0,0.0
+2025-10-23,google,cpc,desktop,India,/products/home-garden,99,318,54.41,155.52,1,126.6
+2025-11-10,youtube,social,desktop,United States,/products/clothing,79,201,40.48,233.38,2,325.52
+2025-02-21,twitter,social,desktop,Netherlands,/,22,56,57.33,130.1,0,0.0
+2025-09-07,facebook,social,desktop,United States,/,22,79,57.17,133.62,0,0.0
+2025-06-26,google,organic,mobile,Australia,/sale,213,606,35.42,293.69,13,2029.68
+2025-12-30,google,cpc,mobile,Spain,/blog,201,394,70.16,135.9,3,90.13
+2025-08-31,instagram,social,desktop,Canada,/gift-cards,39,66,67.26,84.4,0,0.0
+2025-08-15,direct,(none),desktop,United States,/,390,1040,58.37,70.27,11,1503.95
+2025-06-07,facebook,social,mobile,United States,/products/home-garden,93,206,57.17,220.84,3,611.04
+2025-08-12,facebook,cpc,desktop,Germany,/blog/style-tips,66,132,84.68,68.86,0,0.0
+2025-05-18,facebook,cpc,mobile,United States,/sale,145,443,31.92,125.57,7,1036.71
+2025-07-10,instagram,social,mobile,Netherlands,/account/login,37,127,36.74,310.38,0,0.0
+2025-01-07,google,cpc,mobile,Brazil,/products/clothing,60,202,48.96,322.71,1,76.72
+2025-09-24,google,cpc,desktop,United States,/cart,36,77,30.89,282.82,14,2058.27
+2025-09-07,google,cpc,desktop,France,/blog/buying-guides,188,394,59.04,168.84,1,46.43
+2025-06-28,facebook,social,mobile,Netherlands,/cart,46,73,27.96,553.22,6,298.96
+2025-07-18,google,cpc,mobile,Canada,/sale,154,273,32.01,318.37,7,423.61
+2025-11-07,bing,organic,tablet,United States,/products/clothing,11,37,41.51,408.85,0,0.0
+2025-11-12,google,organic,desktop,Netherlands,/,179,506,48.15,256.33,2,187.3
+2025-07-03,bing,cpc,tablet,United States,/,67,210,52.86,132.51,2,371.59
+2025-06-15,direct,(none),mobile,Canada,/blog,125,222,82.72,114.63,0,0.0
+2025-06-03,referral,referral,desktop,United States,/blog/style-tips,42,78,72.15,83.37,0,0.0
+2025-10-26,google,cpc,desktop,United States,/products/electronics,181,538,42.21,371.07,4,518.87
+2025-06-21,facebook,social,mobile,Spain,/contact,7,21,61.71,134.74,0,0.0
+2025-12-24,google,organic,desktop,Sweden,/account/login,165,339,41.59,133.05,1,42.95
+2025-02-13,facebook,social,desktop,United States,/,77,153,56.87,166.52,1,104.18
+2025-12-10,facebook,social,mobile,United Kingdom,/products/accessories,83,159,61.85,220.71,2,60.44
+2025-01-28,google,cpc,tablet,Spain,/blog/style-tips,97,203,69.55,167.5,0,0.0
+2025-09-05,direct,(none),desktop,Australia,/products/electronics,20,43,47.41,299.18,0,0.0
+2025-12-05,google,cpc,mobile,United States,/products,69,340,53.36,157.21,1,165.87
+2025-01-21,google,cpc,mobile,India,/blog,98,204,70.05,58.29,0,0.0
+2025-01-16,tiktok,cpc,mobile,United Kingdom,/products/electronics,14,58,58.93,166.92,0,0.0
+2025-11-06,facebook,social,mobile,Germany,/products/accessories,40,90,51.89,99.04,1,47.82
+2025-03-02,google,organic,desktop,Brazil,/cart,113,295,27.74,314.46,15,2882.8
+2025-03-25,google,organic,mobile,Singapore,/checkout,66,172,32.42,600.52,16,1877.84
+2025-05-06,instagram,cpc,tablet,United States,/products/electronics,27,77,40.27,264.0,0,0.0
+2025-09-22,linkedin,cpc,desktop,India,/new-arrivals,18,67,51.86,98.52,0,0.0
+2025-08-21,direct,(none),tablet,United States,/products,193,810,49.92,364.87,9,1087.92
+2025-12-31,google,cpc,mobile,Brazil,/products/clothing,40,187,35.15,280.42,2,201.69
+2025-08-21,facebook,cpc,desktop,United States,/cart,168,304,20.2,301.49,42,4121.91
+2025-11-11,direct,(none),mobile,United States,/sale,64,99,33.34,349.75,3,256.2
+2025-04-14,bing,cpc,desktop,United Kingdom,/products/clothing,47,110,39.9,458.91,1,223.79
+2025-09-03,pinterest,social,desktop,India,/sale,103,364,26.4,349.48,7,832.98
+2025-01-16,facebook,social,desktop,Netherlands,/products/accessories,56,205,51.52,140.0,1,81.79
+2025-04-21,instagram,social,mobile,Brazil,/blog,59,109,84.76,105.91,0,0.0
+2025-06-17,google,organic,desktop,South Korea,/sale,89,292,25.1,386.12,6,632.23
+2025-04-18,facebook,cpc,mobile,Canada,/blog,74,103,65.25,136.12,0,0.0
+2025-12-27,email,email,mobile,United Kingdom,/cart,118,185,35.27,181.8,50,6943.26
+2025-02-03,facebook,social,desktop,Brazil,/products/clothing,159,400,54.76,85.87,3,152.57
+2025-11-03,google,cpc,desktop,United Kingdom,/products/clothing,31,74,48.87,375.55,0,0.0
+2025-11-12,direct,(none),mobile,Spain,/products,245,1183,57.94,71.5,6,354.48
+2025-07-03,google,cpc,desktop,United States,/new-arrivals,211,517,51.8,121.23,2,387.55
+2025-12-10,google,organic,mobile,United States,/new-arrivals,226,898,37.96,214.01,8,816.32
+2025-05-02,bing,cpc,mobile,Canada,/products/electronics,5,18,36.76,178.81,0,0.0
+2025-05-24,instagram,social,desktop,Germany,/products,98,430,31.32,365.54,3,437.92
+2025-05-31,google,organic,desktop,Canada,/products,69,235,31.29,389.05,1,174.04
+2025-05-23,google,cpc,mobile,Netherlands,/,191,569,51.4,155.12,4,633.27
+2025-03-20,email,email,desktop,United States,/products/clothing,62,280,36.61,140.19,3,561.58
+2025-07-19,instagram,social,desktop,India,/products,56,273,31.03,359.69,1,271.65
+2025-06-21,google,organic,mobile,Canada,/products/clothing,197,791,47.71,196.72,2,219.4
+2025-06-29,google,cpc,mobile,United States,/sale,334,1247,42.47,121.6,26,4276.81
+2025-07-21,google,cpc,mobile,Canada,/products/clothing,174,403,38.61,375.8,3,230.11
+2025-03-19,bing,cpc,desktop,India,/checkout,65,136,31.25,233.47,17,3021.75
+2025-12-05,google,cpc,mobile,United States,/new-arrivals,45,116,39.72,349.1,0,0.0
+2025-10-04,direct,(none),desktop,Netherlands,/products/clothing,19,57,40.14,331.16,1,162.53
+2025-10-24,google,organic,mobile,United States,/sale,355,573,30.95,176.83,34,2432.73
+2025-01-04,google,organic,desktop,Canada,/products,175,425,41.26,187.81,8,1194.38
+2025-11-13,facebook,social,desktop,India,/sale,78,146,52.77,188.4,2,140.43
+2025-11-12,email,email,mobile,France,/checkout,45,120,22.9,523.47,9,836.31
+2025-08-12,google,cpc,mobile,United Kingdom,/,212,460,40.08,127.78,5,819.91
+2025-03-29,direct,(none),mobile,Netherlands,/products/clothing,161,550,34.08,199.25,4,870.43
+2025-01-23,google,cpc,desktop,India,/products/electronics,150,613,42.38,377.04,5,921.01
+2025-08-24,youtube,social,tablet,India,/,61,224,53.6,107.73,1,99.17
+2025-05-19,bing,organic,desktop,United States,/cart,8,22,16.03,422.02,1,182.69
+2025-10-15,bing,organic,mobile,United Kingdom,/products/home-garden,62,207,56.59,196.33,2,203.44
+2025-07-10,facebook,social,desktop,Japan,/products/clothing,164,550,52.99,211.03,7,304.48
+2025-03-19,youtube,social,mobile,Singapore,/products/home-garden,17,45,50.53,71.46,0,0.0
+2025-09-24,direct,(none),desktop,Germany,/blog,177,334,68.74,244.34,2,126.13
+2025-01-25,google,cpc,mobile,United States,/checkout,83,147,34.78,190.61,33,4149.99
+2025-12-14,direct,(none),mobile,Germany,/products,33,98,38.98,338.08,0,0.0
+2025-08-17,bing,organic,tablet,United Kingdom,/products/clothing,78,297,54.43,215.62,1,68.23
+2025-08-17,youtube,social,mobile,Spain,/blog,54,121,85.05,137.69,0,0.0
+2025-02-14,google,cpc,mobile,Spain,/gift-cards,248,967,62.6,187.16,2,169.05
+2025-04-06,email,email,desktop,United States,/blog/style-tips,85,183,78.74,72.84,1,114.98
+2025-04-02,instagram,social,mobile,Brazil,/products/clothing,79,334,49.61,286.53,1,120.26
+2025-05-13,google,organic,mobile,India,/new-arrivals,57,136,61.27,93.75,1,83.07
+2025-02-18,direct,(none),desktop,Spain,/blog/style-tips,87,182,72.4,29.96,0,0.0
+2025-09-06,facebook,cpc,mobile,United States,/products,148,568,52.54,83.07,2,434.11
+2025-06-09,bing,organic,desktop,Spain,/products/accessories,41,92,32.96,357.38,1,57.86
+2025-08-06,bing,organic,mobile,Brazil,/blog,6,8,79.17,134.94,0,0.0
+2025-01-06,twitter,social,tablet,United States,/cart,24,60,20.4,522.43,7,1292.12
+2025-05-25,google,cpc,mobile,France,/checkout,227,581,30.55,214.54,47,3567.69
+2025-10-25,direct,(none),mobile,Australia,/account/login,140,307,63.15,124.59,1,34.32
+2025-01-28,email,email,desktop,UAE,/products/electronics,43,166,46.53,276.53,1,260.67
+2025-10-04,instagram,social,tablet,Spain,/,61,158,41.74,321.18,0,0.0
+2025-08-09,google,cpc,mobile,Brazil,/products/accessories,178,513,45.99,134.33,6,354.85
+2025-10-26,google,cpc,mobile,United States,/products,115,351,40.78,366.79,3,138.01
+2025-10-18,instagram,cpc,mobile,Australia,/products/accessories,51,149,36.4,189.2,2,96.43
+2025-08-12,google,cpc,desktop,Brazil,/about,63,101,69.85,83.88,0,0.0
+2025-10-24,google,cpc,mobile,Canada,/products/home-garden,63,149,54.61,178.53,1,174.79
+2025-10-08,google,organic,desktop,India,/,99,380,50.95,177.92,3,342.47
+2025-05-04,google,cpc,desktop,Netherlands,/products/electronics,165,534,46.15,305.82,2,391.93
+2025-10-14,referral,referral,desktop,United States,/,22,48,51.11,158.37,0,0.0
+2025-01-29,youtube,social,mobile,United States,/,77,244,50.28,85.41,1,70.63
+2025-12-07,email,email,mobile,United States,/products/accessories,89,318,55.12,93.62,2,97.66
+2025-10-01,facebook,cpc,mobile,India,/new-arrivals,52,171,70.85,104.15,0,0.0
+2025-01-28,bing,organic,mobile,United Kingdom,/sale,68,218,34.68,340.19,6,1227.84
+2025-08-13,direct,(none),desktop,United States,/,213,496,57.96,74.05,3,165.43
+2025-06-17,instagram,social,desktop,Germany,/,99,304,37.06,229.09,3,697.09
+2025-06-13,instagram,social,mobile,Australia,/blog/style-tips,28,36,70.31,93.09,0,0.0
+2025-10-13,direct,(none),tablet,UAE,/,27,69,38.96,129.34,0,0.0
+2025-08-11,email,email,desktop,India,/products,62,275,48.66,241.49,1,104.74
+2025-04-03,facebook,cpc,mobile,UAE,/products,68,211,46.05,356.89,2,315.4
+2025-02-18,direct,(none),mobile,United States,/cart,250,626,34.43,337.05,86,12700.64
+2025-10-19,google,organic,desktop,United States,/blog/buying-guides,177,300,60.34,222.21,2,347.68
+2025-12-01,google,cpc,mobile,India,/blog/buying-guides,241,503,80.29,107.18,2,292.67
+2025-11-11,google,cpc,mobile,United States,/products,183,489,37.86,274.45,8,818.68
+2025-01-24,instagram,cpc,mobile,India,/new-arrivals,57,97,52.59,76.93,0,0.0
+2025-07-21,google,cpc,desktop,United States,/products/accessories,223,682,54.17,90.22,10,788.22
+2025-09-07,facebook,social,mobile,Australia,/new-arrivals,93,170,49.31,106.7,1,45.64
+2025-11-17,youtube,social,mobile,Brazil,/,60,114,58.42,178.97,1,79.62
+2025-07-20,google,organic,mobile,Netherlands,/products/clothing,227,791,54.27,137.88,11,1648.18
+2025-11-27,facebook,social,mobile,United States,/new-arrivals,118,326,65.3,157.28,1,234.79
+2025-07-19,tiktok,cpc,desktop,Brazil,/about,28,94,59.46,140.86,0,0.0
+2025-08-01,tiktok,cpc,mobile,United States,/,69,165,65.19,114.59,1,41.54
+2025-05-13,referral,referral,desktop,Brazil,/products/home-garden,23,84,32.6,450.9,1,288.67
+2025-11-09,direct,(none),desktop,United States,/,276,916,54.05,180.57,3,262.11
+2025-08-01,email,email,mobile,Japan,/products,48,108,52.31,96.46,1,156.92
+2025-07-29,linkedin,cpc,tablet,India,/blog,67,162,67.41,89.05,0,0.0
+2025-11-25,google,cpc,mobile,Germany,/new-arrivals,107,397,63.53,97.05,1,214.12
+2025-03-17,bing,cpc,desktop,Spain,/sale,119,442,35.11,175.38,3,297.98
+2025-10-04,google,organic,desktop,United Kingdom,/products,13,57,36.03,393.18,0,0.0
+2025-07-10,google,cpc,mobile,United States,/sale,151,504,54.8,134.84,13,1749.16
+2025-02-20,google,cpc,desktop,United States,/,143,456,48.97,318.0,3,821.93
+2025-08-02,email,email,desktop,India,/products/clothing,130,342,48.66,266.49,5,280.66
+2025-06-05,google,organic,desktop,United States,/products/accessories,290,1079,50.48,82.33,14,993.39
+2025-12-07,direct,(none),mobile,United Kingdom,/products/home-garden,198,434,36.24,349.33,8,1552.89
+2025-01-10,google,cpc,mobile,United States,/blog,222,470,73.55,73.3,2,261.36
+2025-06-12,facebook,cpc,mobile,United States,/,61,105,52.65,54.08,0,0.0
+2025-07-19,google,organic,mobile,United Kingdom,/products/electronics,23,59,48.62,222.66,0,0.0
+2025-07-28,google,organic,mobile,United States,/cart,151,444,24.15,407.99,21,1700.82
+2025-10-27,youtube,cpc,mobile,France,/products/accessories,39,67,55.66,211.41,1,112.34
+2025-06-25,direct,(none),mobile,Australia,/products,127,619,55.39,155.63,1,73.55
+2025-12-23,bing,cpc,desktop,Brazil,/sale,15,53,28.09,292.91,1,144.9
+2025-12-23,referral,referral,mobile,South Korea,/products/clothing,29,122,51.85,222.03,1,114.12
+2025-07-05,google,cpc,tablet,Australia,/products,220,861,38.93,196.19,11,880.66
+2025-12-14,instagram,cpc,desktop,Spain,/,127,461,56.11,68.26,2,184.75
+2025-04-25,google,cpc,desktop,United Kingdom,/products/electronics,34,150,35.64,466.77,0,0.0
+2025-02-02,direct,(none),mobile,India,/,270,477,45.74,298.53,8,1180.61
+2025-12-22,google,organic,mobile,Japan,/,216,378,41.7,254.33,6,969.48
+2025-11-30,pinterest,social,mobile,United Kingdom,/,15,49,61.64,126.33,0,0.0
+2025-09-04,twitter,social,mobile,United States,/,20,51,57.1,166.32,0,0.0
+2025-06-08,direct,(none),mobile,United States,/products/accessories,24,50,46.2,444.67,0,0.0
+2025-02-05,facebook,social,mobile,Australia,/products/clothing,149,728,47.26,128.88,1,51.58
+2025-11-16,google,cpc,desktop,Singapore,/products,63,282,30.25,272.74,2,457.81
+2025-04-12,google,organic,mobile,United States,/,84,130,59.85,106.84,2,291.75
+2025-07-10,direct,(none),desktop,United States,/,264,854,45.74,330.25,6,743.81
+2025-03-06,youtube,cpc,mobile,United States,/products/clothing,79,173,53.36,154.65,1,113.81
+2025-09-11,instagram,cpc,desktop,Brazil,/sale,46,95,35.63,139.3,4,298.08
+2025-04-28,direct,(none),desktop,United Kingdom,/products/clothing,115,401,30.62,186.84,6,381.83
+2025-07-04,google,organic,mobile,Australia,/products,58,238,59.97,206.02,1,152.26
+2025-07-27,email,email,mobile,India,/blog,106,158,64.23,184.39,1,75.9
+2025-08-08,email,email,mobile,India,/products/home-garden,40,117,55.62,210.51,1,167.11
+2025-10-03,google,cpc,mobile,Brazil,/checkout,94,221,37.57,346.58,12,1409.46
+2025-07-17,google,organic,mobile,Canada,/products/clothing,142,288,56.31,85.02,6,966.93
+2025-10-22,pinterest,social,desktop,Australia,/products,1,3,45.12,231.56,0,0.0
+2025-08-25,direct,(none),mobile,Spain,/products/clothing,110,422,37.37,350.55,6,438.07
+2025-11-18,instagram,social,desktop,France,/products,65,237,31.91,349.32,2,161.84
+2025-02-07,direct,(none),mobile,France,/about,19,29,40.26,287.17,0,0.0
+2025-02-04,google,cpc,mobile,Singapore,/,262,942,41.93,142.11,7,576.24
+2025-11-22,email,email,mobile,United Kingdom,/,23,78,47.32,205.42,0,0.0
+2025-04-09,bing,organic,mobile,Spain,/blog/buying-guides,22,47,75.64,119.87,0,0.0
+2025-07-22,pinterest,social,mobile,United States,/products,2,6,43.56,393.38,0,0.0
+2025-02-04,linkedin,cpc,mobile,Canada,/gift-cards,14,45,67.34,87.79,0,0.0
+2025-06-16,referral,referral,desktop,UAE,/new-arrivals,56,180,69.12,60.13,0,0.0
+2025-10-27,facebook,social,desktop,United States,/products/accessories,58,197,40.48,136.78,2,74.62
+2025-05-02,pinterest,social,desktop,United Kingdom,/products,6,29,37.21,373.89,0,0.0
+2025-10-04,google,cpc,tablet,Japan,/new-arrivals,239,670,39.6,222.91,9,1778.17
+2025-03-26,twitter,social,mobile,Germany,/products,74,247,41.92,418.45,1,114.53
+2025-08-10,email,email,mobile,United Kingdom,/about,142,267,62.1,118.04,1,30.79
+2025-08-29,google,organic,mobile,Spain,/new-arrivals,170,431,50.75,96.17,5,1039.84
+2025-05-11,email,email,desktop,India,/new-arrivals,169,355,31.38,257.74,7,1126.54
+2025-01-07,google,organic,desktop,Mexico,/products/electronics,221,1045,34.15,341.25,10,3065.7
+2025-07-23,bing,organic,tablet,Japan,/,12,30,44.07,146.6,0,0.0
+2025-09-07,google,organic,mobile,Japan,/,235,798,61.19,143.66,5,401.33
+2025-12-11,email,email,mobile,France,/,17,47,56.02,189.82,0,0.0
+2025-08-08,facebook,social,tablet,Sweden,/blog/buying-guides,107,181,70.86,133.86,1,70.71
+2025-09-29,google,cpc,desktop,United States,/products/clothing,144,369,53.94,63.42,2,179.39
+2025-07-24,twitter,social,mobile,South Korea,/checkout,61,181,38.04,204.05,14,1826.42
+2025-12-04,bing,organic,mobile,France,/,61,208,45.35,130.77,0,0.0
+2025-10-01,direct,(none),mobile,Australia,/contact,206,784,35.96,285.74,4,668.33
+2025-05-13,google,organic,mobile,United Kingdom,/products/accessories,200,771,36.44,339.15,8,421.55
+2025-01-05,instagram,cpc,mobile,Japan,/products,66,266,42.07,340.79,1,150.46
+2025-05-21,referral,referral,desktop,United States,/products,44,194,47.92,389.49,1,254.78
+2025-09-07,twitter,social,tablet,Germany,/about,3,8,45.85,289.43,0,0.0
+2025-09-28,twitter,social,desktop,United States,/about,47,108,61.65,58.12,0,0.0
+2025-06-05,instagram,social,desktop,India,/products/clothing,27,114,30.23,317.95,1,97.6
+2025-08-07,bing,organic,tablet,United States,/account/login,23,88,36.72,208.46,0,0.0
+2025-07-26,google,organic,mobile,India,/new-arrivals,247,849,74.33,66.37,5,536.89
+2025-09-18,google,cpc,desktop,Canada,/products,229,721,47.57,157.25,10,1429.44
+2025-11-30,google,organic,tablet,Italy,/,219,632,39.33,140.3,7,336.28
+2025-06-03,google,cpc,tablet,United States,/products/home-garden,157,427,55.76,165.37,5,275.83
+2025-10-30,facebook,cpc,desktop,India,/products/home-garden,111,211,59.68,83.01,3,369.87
+2025-10-16,direct,(none),mobile,United States,/gift-cards,107,167,56.45,66.5,1,39.9
+2025-07-05,linkedin,cpc,mobile,Brazil,/products,13,40,41.89,189.78,0,0.0
+2025-09-08,google,cpc,desktop,Spain,/products/home-garden,40,77,39.74,396.71,1,198.72
+2025-03-07,google,cpc,desktop,United States,/,197,652,52.69,141.31,5,1126.73
+2025-04-28,facebook,cpc,tablet,United Kingdom,/products,25,55,38.96,446.24,0,0.0
+2025-08-06,bing,organic,mobile,India,/gift-cards,69,223,50.68,161.89,1,114.57
+2025-05-06,referral,referral,desktop,Singapore,/sale,94,227,33.83,223.88,3,685.47
+2025-03-02,google,cpc,mobile,United States,/new-arrivals,130,294,71.9,23.54,2,239.39
+2025-06-18,google,organic,mobile,Italy,/,13,35,50.47,123.11,0,0.0
+2025-04-26,instagram,cpc,mobile,India,/,23,72,43.49,320.89,0,0.0
+2025-02-26,google,organic,mobile,India,/products,51,203,59.92,154.04,1,217.94
+2025-07-24,instagram,cpc,mobile,Singapore,/blog/buying-guides,22,36,77.74,90.6,0,0.0
+2025-09-03,google,cpc,mobile,India,/sale,68,232,52.85,79.76,5,857.21
+2025-04-28,google,cpc,mobile,Sweden,/checkout,14,33,19.65,523.8,2,243.2
+2025-05-18,facebook,social,desktop,United States,/cart,13,32,24.39,441.06,2,168.16
+2025-12-16,direct,(none),mobile,France,/products/electronics,145,553,41.24,163.16,6,676.66
+2025-10-07,direct,(none),desktop,Sweden,/products,19,61,52.29,224.34,0,0.0
+2025-07-07,facebook,social,mobile,India,/products/clothing,133,581,47.82,160.33,2,302.71
+2025-09-20,referral,referral,mobile,India,/products/accessories,50,125,37.24,373.91,2,123.18
+2025-06-05,youtube,cpc,desktop,Canada,/,6,18,41.94,318.35,0,0.0
+2025-05-08,referral,referral,desktop,United States,/products,92,273,52.1,95.92,2,325.0
+2025-07-02,google,cpc,mobile,UAE,/products/home-garden,37,122,56.67,163.42,1,106.27
+2025-07-22,google,organic,desktop,India,/,43,152,49.24,145.1,0,0.0
+2025-04-01,email,email,mobile,United States,/products,30,125,50.81,121.91,0,0.0
+2025-01-23,google,organic,mobile,South Korea,/products/accessories,212,374,43.29,279.28,7,273.55
+2025-06-01,google,cpc,mobile,Mexico,/,125,392,60.51,173.42,1,32.23
+2025-05-25,facebook,social,mobile,United Kingdom,/checkout,16,38,35.93,387.1,4,461.72
+2025-12-31,email,email,desktop,UAE,/blog,81,144,84.29,42.93,1,54.49
+2025-07-17,facebook,social,mobile,Australia,/products/electronics,40,176,44.65,313.88,1,248.32
+2025-10-23,email,email,desktop,United States,/,151,574,43.73,316.69,6,448.52
+2025-03-12,google,cpc,desktop,United Kingdom,/,109,321,49.85,136.72,1,58.17
+2025-08-02,google,organic,mobile,United States,/products/home-garden,130,328,54.32,100.12,2,263.11
+2025-12-15,tiktok,cpc,desktop,Japan,/cart,46,98,39.59,184.58,11,919.43
+2025-11-28,facebook,social,mobile,United States,/sale,14,26,38.0,150.43,1,42.65
+2025-10-19,direct,(none),mobile,United Kingdom,/checkout,101,265,28.26,391.35,27,2668.69
+2025-05-29,facebook,social,mobile,France,/new-arrivals,86,259,79.7,21.49,1,130.03
+2025-02-14,instagram,cpc,mobile,South Korea,/,94,161,57.33,88.4,2,173.73
+2025-10-19,instagram,cpc,desktop,United Kingdom,/about,59,213,68.08,152.33,0,0.0
+2025-05-15,youtube,social,desktop,Germany,/blog,35,67,58.16,208.91,0,0.0
+2025-08-25,direct,(none),mobile,Germany,/cart,37,60,39.04,219.46,6,1037.12
+2025-08-29,google,organic,mobile,United States,/sale,36,86,39.05,338.16,3,283.0
+2025-06-02,youtube,cpc,desktop,Canada,/sale,35,130,49.08,149.65,2,284.65
+2025-12-23,facebook,social,desktop,Japan,/products/accessories,50,158,46.01,377.43,1,31.82
+2025-03-17,instagram,cpc,mobile,Singapore,/products/electronics,95,191,53.32,220.67,1,360.26
+2025-10-07,email,email,mobile,United States,/,9,21,47.95,224.78,0,0.0
+2025-06-30,facebook,social,mobile,UAE,/products,122,400,53.66,188.73,2,414.45
+2025-02-14,email,email,mobile,United States,/checkout,132,346,30.43,492.55,53,9336.38
+2025-10-11,google,cpc,mobile,United States,/products/clothing,49,102,55.33,183.81,1,64.44
+2025-04-24,google,cpc,desktop,France,/blog/buying-guides,202,255,59.31,305.83,1,36.13
+2025-05-15,linkedin,social,mobile,Netherlands,/cart,27,56,17.73,333.49,5,419.34
+2025-10-18,direct,(none),mobile,United Kingdom,/products,163,593,54.25,60.25,4,227.45
+2025-04-23,google,cpc,tablet,United States,/products/clothing,99,408,44.29,463.38,2,423.55
+2025-02-22,direct,(none),mobile,United States,/new-arrivals,301,900,44.14,195.76,4,514.7
+2025-09-19,google,cpc,mobile,Japan,/sale,125,223,38.48,153.8,7,570.23
+2025-02-03,facebook,social,mobile,United States,/products/accessories,24,70,56.92,71.71,0,0.0
+2025-05-21,facebook,cpc,mobile,Germany,/products/accessories,10,22,64.98,215.17,0,0.0
+2025-09-28,google,cpc,mobile,India,/blog/style-tips,195,310,67.69,151.22,1,142.05
+2025-03-04,youtube,social,mobile,United States,/,20,73,43.01,303.07,0,0.0
+2025-10-03,referral,referral,mobile,Brazil,/,44,102,58.39,70.66,0,0.0
+2025-03-06,facebook,cpc,desktop,Spain,/account/login,130,364,44.49,170.14,2,222.1
+2025-12-31,google,cpc,desktop,United States,/sale,251,414,30.4,146.98,9,1280.45
+2025-07-06,facebook,social,desktop,India,/blog,21,29,86.99,161.22,0,0.0
+2025-08-24,google,organic,mobile,Canada,/products/electronics,247,901,38.89,226.07,7,1330.08
+2025-02-25,bing,organic,tablet,United States,/,6,12,44.65,201.14,0,0.0
+2025-04-23,twitter,social,mobile,United States,/products,37,152,32.82,337.74,1,97.2
+2025-12-15,google,organic,mobile,India,/account/login,119,277,40.16,269.8,3,564.44
+2025-02-26,google,organic,desktop,Sweden,/blog/style-tips,131,182,64.14,176.12,2,157.38
+2025-06-30,facebook,social,tablet,Brazil,/about,128,228,64.84,178.44,1,63.71
+2025-05-06,direct,(none),mobile,France,/,197,430,54.27,181.41,2,314.63
+2025-10-29,facebook,social,mobile,United States,/products/home-garden,36,93,64.11,163.0,0,0.0
+2025-03-18,instagram,cpc,desktop,Australia,/products,12,24,37.08,135.02,0,0.0
+2025-12-05,email,email,mobile,United Kingdom,/products,148,364,42.75,276.9,5,545.95
+2025-05-14,pinterest,social,mobile,India,/contact,75,138,63.71,79.93,0,0.0
+2025-06-02,direct,(none),desktop,United Kingdom,/contact,32,83,42.53,278.15,0,0.0
+2025-08-07,instagram,cpc,mobile,Mexico,/,19,57,45.11,235.82,0,0.0
+2025-05-31,google,cpc,mobile,Australia,/products/clothing,127,573,42.7,334.74,6,958.65
+2025-10-15,twitter,social,mobile,Italy,/sale,24,54,29.1,214.41,0,0.0
+2025-11-06,youtube,social,mobile,United States,/,83,136,51.04,176.26,1,213.6
+2025-12-03,direct,(none),mobile,United States,/,69,224,50.17,138.31,1,75.02
+2025-02-24,instagram,cpc,mobile,United States,/,5,7,55.21,103.21,0,0.0
+2025-08-23,google,organic,mobile,Netherlands,/products/clothing,241,992,36.19,336.26,14,1209.08
+2025-10-25,facebook,social,desktop,United States,/,67,256,61.89,159.9,0,0.0
+2025-03-31,twitter,social,desktop,India,/,85,286,44.36,107.36,1,54.88
+2025-03-10,referral,referral,mobile,India,/sale,34,64,47.99,257.28,2,207.36
+2025-07-04,email,email,mobile,Australia,/account/login,132,260,43.61,189.12,4,795.44
+2025-03-07,email,email,mobile,India,/,98,348,59.27,180.87,1,91.55
+2025-09-23,pinterest,social,mobile,United States,/new-arrivals,19,73,74.01,62.14,0,0.0
+2025-01-31,google,cpc,desktop,United Kingdom,/blog,73,164,73.3,134.84,0,0.0
+2025-11-10,pinterest,social,tablet,United States,/,6,12,49.5,156.94,0,0.0
+2025-01-14,email,email,desktop,Spain,/new-arrivals,191,466,35.01,237.39,3,444.64
+2025-01-30,google,organic,desktop,United States,/blog,141,316,62.5,80.46,0,0.0
+2025-11-05,direct,(none),tablet,United States,/products/electronics,178,397,45.58,260.12,3,1122.51
+2025-12-01,google,cpc,mobile,Canada,/,303,1174,42.61,230.25,6,363.51
+2025-02-28,google,organic,mobile,Canada,/products,25,70,47.84,129.07,0,0.0
+2025-01-27,direct,(none),desktop,United Kingdom,/,347,1307,49.77,185.24,9,1039.72
+2025-10-01,instagram,cpc,mobile,United Kingdom,/blog,19,45,78.58,128.05,0,0.0
+2025-01-20,direct,(none),mobile,United States,/sale,14,40,34.33,209.98,0,0.0
+2025-07-03,instagram,social,mobile,Canada,/,89,147,57.25,69.08,2,105.16
+2025-02-28,direct,(none),desktop,Spain,/products/accessories,168,277,36.48,365.91,5,320.38
+2025-05-02,google,cpc,mobile,Japan,/products/electronics,234,666,48.62,393.24,11,1059.27
+2025-04-21,facebook,social,mobile,France,/products/electronics,24,117,56.64,148.69,1,380.99
+2025-12-04,instagram,cpc,mobile,United States,/products/accessories,45,94,42.87,151.06,2,140.39
+2025-09-16,google,cpc,desktop,Germany,/products/clothing,72,322,43.44,257.51,1,64.97
+2025-02-11,facebook,social,tablet,Canada,/sale,73,112,39.77,131.6,2,310.62
+2025-03-09,instagram,cpc,tablet,United Kingdom,/products/electronics,33,136,55.23,199.24,0,0.0
+2025-07-01,tiktok,cpc,desktop,France,/products/clothing,86,219,60.53,235.6,1,110.68
+2025-08-13,google,cpc,desktop,South Korea,/,179,670,56.1,98.42,2,168.03
+2025-04-18,facebook,social,desktop,Germany,/,52,135,49.72,288.37,1,89.95
+2025-04-16,direct,(none),mobile,Italy,/account/login,147,514,35.6,150.79,3,495.93
+2025-06-01,pinterest,social,mobile,India,/products,18,89,36.33,393.26,0,0.0
+2025-09-17,facebook,social,desktop,India,/blog,14,33,71.57,130.84,0,0.0
+2025-01-05,google,cpc,mobile,South Korea,/sale,150,530,34.86,337.71,16,556.88
+2025-11-19,facebook,social,desktop,United States,/products,133,395,37.68,168.07,6,961.12
+2025-09-17,google,cpc,mobile,Brazil,/products,115,365,45.62,339.01,5,545.19
+2025-11-11,direct,(none),desktop,United States,/new-arrivals,45,107,60.64,57.38,0,0.0
+2025-10-02,google,organic,desktop,United Kingdom,/new-arrivals,253,640,52.12,52.05,8,879.07
+2025-03-05,email,email,desktop,United States,/blog,23,42,76.98,133.54,0,0.0
+2025-10-29,email,email,desktop,Netherlands,/blog,152,242,57.99,184.27,2,162.65
+2025-12-26,instagram,social,mobile,Sweden,/new-arrivals,131,231,44.86,158.03,2,264.56
+2025-11-19,referral,referral,desktop,United States,/checkout,74,126,24.47,495.66,21,1693.53
+2025-07-12,google,organic,mobile,France,/,345,551,44.48,287.25,10,912.81
+2025-04-15,email,email,desktop,United States,/products/clothing,37,153,37.94,304.24,0,0.0
+2025-04-13,bing,cpc,mobile,United States,/products/clothing,21,46,55.46,93.51,0,0.0
+2025-08-07,direct,(none),mobile,Brazil,/checkout,148,364,29.26,369.35,19,2375.27
+2025-01-27,google,cpc,mobile,India,/products,71,261,43.54,290.24,4,1098.33
+2025-10-14,facebook,social,desktop,Australia,/products/home-garden,89,326,53.34,194.27,4,412.76
+2025-07-04,instagram,social,desktop,United Kingdom,/cart,78,187,20.5,318.3,12,2167.01
+2025-01-15,direct,(none),desktop,United States,/about,134,241,47.74,178.56,2,222.69
+2025-01-09,facebook,social,desktop,United Kingdom,/new-arrivals,151,378,69.53,173.76,2,237.16
+2025-05-22,direct,(none),mobile,France,/blog/style-tips,89,138,69.52,186.9,0,0.0
+2025-02-16,google,organic,mobile,Canada,/account/login,211,322,59.36,191.49,2,531.47
+2025-03-09,facebook,social,desktop,United States,/,124,459,48.56,222.47,2,207.02
+2025-11-20,bing,organic,mobile,Netherlands,/products/electronics,69,255,45.43,207.06,3,797.37
+2025-04-18,google,cpc,mobile,Mexico,/products/home-garden,131,242,42.82,142.13,7,391.44
+2025-04-06,twitter,social,desktop,India,/products/accessories,62,166,48.08,269.26,0,0.0
+2025-04-30,email,email,mobile,Brazil,/account/login,12,22,39.86,274.41,0,0.0
+2025-10-18,twitter,social,desktop,Brazil,/,15,52,39.13,136.87,0,0.0
+2025-06-04,facebook,cpc,mobile,United States,/,60,216,54.89,154.82,1,208.54
+2025-12-28,google,organic,mobile,United Kingdom,/checkout,207,412,33.99,344.09,71,3005.67
+2025-07-09,google,cpc,desktop,Brazil,/,67,175,35.89,282.98,1,72.22
+2025-03-06,twitter,social,mobile,United States,/account/login,80,168,68.36,128.53,0,0.0
+2025-02-09,facebook,cpc,mobile,UAE,/sale,133,440,48.33,286.69,8,1585.6
+2025-05-05,bing,organic,mobile,India,/blog,56,87,64.58,139.72,0,0.0
+2025-01-03,facebook,cpc,desktop,Germany,/products,79,211,41.19,312.43,2,281.7
+2025-10-13,google,cpc,mobile,Japan,/,82,157,49.72,119.65,2,125.19
+2025-06-05,google,cpc,mobile,India,/,70,203,59.13,161.61,2,307.84
+2025-03-05,google,organic,mobile,United States,/products,206,892,43.66,261.77,6,402.94
+2025-07-26,instagram,cpc,mobile,Mexico,/,65,184,49.29,195.84,1,182.15
+2025-11-22,google,organic,mobile,Germany,/gift-cards,156,519,71.12,76.93,1,77.36
+2025-12-01,facebook,social,desktop,Netherlands,/,90,342,49.69,215.29,1,218.81
+2025-04-01,referral,referral,desktop,Netherlands,/contact,20,66,32.79,270.51,0,0.0
+2025-09-24,referral,referral,mobile,United Kingdom,/products,69,163,50.31,160.93,1,145.55
+2025-01-21,facebook,social,tablet,Germany,/products/clothing,31,75,58.38,134.54,1,98.58
+2025-02-19,facebook,social,mobile,Italy,/products/clothing,71,214,46.0,124.41,2,123.28
+2025-05-30,facebook,social,mobile,Germany,/products/clothing,80,197,44.3,212.75,3,149.26
+2025-09-22,facebook,social,tablet,UAE,/sale,163,397,42.2,324.28,5,863.61
+2025-03-03,direct,(none),mobile,Canada,/sale,314,1113,52.42,54.93,18,3827.86
+2025-05-17,direct,(none),desktop,France,/cart,141,255,30.23,216.85,15,2442.78
+2025-11-22,direct,(none),tablet,United States,/products/electronics,136,529,43.65,209.17,4,1208.88
+2025-04-04,instagram,cpc,tablet,India,/products/clothing,11,47,35.09,365.97,0,0.0
+2025-02-25,email,email,mobile,United Kingdom,/blog,31,64,66.0,107.03,0,0.0
+2025-12-06,google,cpc,tablet,Germany,/blog,68,164,82.29,71.6,0,0.0
+2025-08-06,direct,(none),mobile,South Korea,/,135,249,47.13,265.51,1,82.65
+2025-08-07,email,email,desktop,France,/blog/buying-guides,137,213,59.81,274.82,4,741.09
+2025-11-07,direct,(none),mobile,Germany,/products,122,582,38.36,359.66,2,93.65
+2025-02-15,facebook,social,desktop,Brazil,/products,87,210,57.96,233.92,3,357.37
+2025-07-05,facebook,social,tablet,United States,/sale,45,113,41.5,228.07,1,53.3
+2025-09-16,youtube,cpc,desktop,India,/products/accessories,10,29,49.51,405.69,0,0.0
+2025-08-28,direct,(none),desktop,Brazil,/products/clothing,133,617,46.26,314.86,4,511.62
+2025-01-04,direct,(none),mobile,United States,/products/electronics,229,611,42.0,372.13,7,2271.86
+2025-01-21,email,email,tablet,United Kingdom,/products,58,151,56.24,183.8,3,205.76
+2025-04-17,facebook,social,mobile,United States,/blog,36,47,91.23,44.71,0,0.0
+2025-06-12,facebook,cpc,tablet,Brazil,/products/electronics,135,315,38.8,261.07,7,1648.46
+2025-05-21,twitter,social,mobile,Netherlands,/,2,3,56.3,179.95,0,0.0
+2025-07-10,direct,(none),mobile,United States,/products/home-garden,199,701,44.83,124.83,6,595.77
+2025-03-15,pinterest,social,desktop,Brazil,/new-arrivals,22,82,33.68,128.1,0,0.0
+2025-08-01,youtube,cpc,mobile,Germany,/sale,51,191,37.23,267.11,1,168.25
+2025-10-20,google,organic,desktop,Japan,/,231,858,40.66,264.84,5,822.33
+2025-08-05,facebook,cpc,desktop,South Korea,/,28,43,59.31,51.76,0,0.0
+2025-06-26,google,cpc,mobile,Sweden,/products/clothing,149,494,50.44,230.6,4,602.62
+2025-05-15,google,cpc,mobile,United States,/products/home-garden,68,267,37.86,230.97,3,792.76
+2025-09-19,google,cpc,mobile,United States,/new-arrivals,193,362,68.5,104.4,2,181.06
+2025-03-26,direct,(none),desktop,France,/,167,650,42.41,343.0,6,601.87
+2025-11-10,direct,(none),mobile,United Kingdom,/,305,1202,47.42,247.85,4,363.18
+2025-10-27,tiktok,social,mobile,United States,/products,4,15,54.13,155.86,0,0.0
+2025-11-09,instagram,social,tablet,France,/new-arrivals,10,37,36.45,319.06,0,0.0
+2025-09-07,twitter,social,desktop,United States,/new-arrivals,107,387,49.78,208.12,1,75.43
+2025-05-22,linkedin,cpc,mobile,Netherlands,/gift-cards,11,16,62.47,83.21,0,0.0
+2025-05-17,google,cpc,mobile,Germany,/products/accessories,142,521,33.48,294.45,3,135.94
+2025-07-21,bing,organic,mobile,Brazil,/about,74,270,35.09,286.1,1,130.15
+2025-04-03,google,cpc,mobile,Mexico,/blog/buying-guides,227,535,78.9,72.14,1,190.47
+2025-03-24,google,cpc,desktop,France,/blog,237,311,71.15,154.67,2,112.4
+2025-11-24,google,cpc,mobile,Netherlands,/products/clothing,216,715,36.65,175.93,9,767.02
+2025-03-16,bing,cpc,mobile,Mexico,/,51,200,45.93,138.75,1,30.74
+2025-12-22,referral,referral,desktop,India,/blog/buying-guides,17,25,73.37,87.29,0,0.0
+2025-07-31,google,cpc,desktop,Germany,/cart,196,528,31.03,336.91,36,2025.37
+2025-05-10,tiktok,social,desktop,India,/new-arrivals,64,182,60.97,181.4,1,67.18
+2025-12-15,direct,(none),tablet,United States,/blog,40,88,58.74,126.07,0,0.0
+2025-04-02,email,email,desktop,India,/,45,174,45.19,134.63,0,0.0
+2025-07-01,google,cpc,desktop,India,/,86,265,53.8,53.06,2,74.26
+2025-09-28,google,cpc,mobile,United States,/cart,105,292,23.25,361.55,42,6362.97
+2025-10-30,google,cpc,mobile,Germany,/cart,157,400,34.71,225.14,32,3381.32
+2025-01-23,pinterest,social,mobile,United States,/products,41,90,39.73,384.0,1,85.55
+2025-05-04,direct,(none),tablet,Sweden,/blog/style-tips,244,558,60.74,249.58,2,333.37
+2025-12-01,twitter,social,mobile,United States,/blog/style-tips,49,76,83.45,112.26,0,0.0
+2025-08-18,google,cpc,mobile,Germany,/,31,71,46.14,199.55,0,0.0
+2025-10-19,google,organic,mobile,Spain,/products,152,689,45.1,142.1,4,555.36
+2025-08-15,direct,(none),desktop,India,/account/login,194,566,67.94,192.56,2,179.96
+2025-07-20,facebook,social,desktop,United States,/sale,133,479,35.16,179.39,5,244.1
+2025-01-20,google,organic,desktop,United States,/,292,1063,35.88,104.95,11,1619.95
+2025-08-21,instagram,cpc,mobile,United States,/new-arrivals,50,121,36.06,214.98,1,90.26
+2025-07-25,google,cpc,mobile,South Korea,/products/electronics,127,533,43.17,263.03,3,492.8
+2025-11-13,facebook,social,desktop,Brazil,/products/electronics,60,204,48.74,388.54,1,283.62
+2025-12-04,facebook,social,mobile,South Korea,/,136,262,63.2,170.13,1,66.28
+2025-03-08,email,email,mobile,South Korea,/sale,41,70,48.77,178.32,3,189.93
+2025-06-11,direct,(none),mobile,Australia,/products,215,792,37.46,292.12,8,1158.02
+2025-03-11,linkedin,cpc,mobile,United States,/,69,204,63.23,135.02,1,294.52
+2025-02-05,google,cpc,mobile,United Kingdom,/,211,691,41.49,103.99,8,563.57
+2025-05-03,bing,cpc,mobile,India,/,80,186,62.51,136.05,0,0.0
+2025-04-13,linkedin,cpc,mobile,Australia,/products,49,147,56.48,140.11,1,130.69
+2025-05-17,google,cpc,tablet,United States,/sale,299,533,46.37,193.35,12,2225.27
+2025-02-24,direct,(none),desktop,United States,/blog,52,126,78.75,30.79,0,0.0
+2025-09-29,google,organic,desktop,India,/new-arrivals,123,449,47.7,119.89,4,672.98
+2025-04-07,google,cpc,desktop,United States,/products/electronics,91,320,40.66,357.43,5,746.64
+2025-11-14,twitter,social,mobile,Brazil,/new-arrivals,2,6,47.82,274.52,0,0.0
+2025-02-03,direct,(none),mobile,France,/products/clothing,86,368,57.74,68.02,2,299.66
+2025-07-26,instagram,cpc,mobile,United States,/blog,6,14,71.92,77.71,0,0.0
+2025-03-30,google,organic,mobile,United States,/products/clothing,96,248,39.28,196.01,4,445.07
+2025-02-24,google,cpc,desktop,Germany,/,197,301,38.97,271.01,4,294.71
+2025-07-09,direct,(none),mobile,India,/products/electronics,93,378,57.1,143.79,2,906.61
+2025-06-14,email,email,desktop,Germany,/blog/buying-guides,138,325,81.42,46.28,1,286.64
+2025-05-17,google,cpc,desktop,Brazil,/products,118,256,45.83,381.16,2,249.68
+2025-10-02,google,cpc,mobile,Mexico,/sale,221,820,40.6,275.16,21,1411.96
+2025-06-17,direct,(none),mobile,Netherlands,/products/electronics,170,561,38.9,312.36,8,807.59
+2025-05-01,google,cpc,tablet,United Kingdom,/products/electronics,136,435,42.99,267.09,3,857.37
+2025-12-16,direct,(none),desktop,Australia,/products/clothing,74,358,33.44,254.04,2,135.26
+2025-12-23,facebook,cpc,mobile,Canada,/products,130,262,54.34,103.29,5,675.0
+2025-11-08,google,organic,mobile,United States,/,138,415,51.42,56.25,4,817.83
+2025-12-12,google,cpc,desktop,United Kingdom,/,259,528,35.31,315.09,5,533.57
+2025-10-15,direct,(none),mobile,United States,/,188,287,38.78,340.3,2,274.09
+2025-07-10,google,cpc,desktop,United States,/,103,394,57.86,145.51,3,501.75
+2025-05-01,instagram,cpc,mobile,Australia,/products/clothing,30,65,34.74,282.7,1,26.1
+2025-05-24,bing,cpc,mobile,United States,/sale,29,75,46.75,208.84,2,254.43
+2025-01-25,google,organic,desktop,India,/products/clothing,115,358,33.64,215.11,4,395.68
+2025-10-05,facebook,social,mobile,United States,/,158,449,66.98,71.76,1,186.09
+2025-10-21,google,organic,desktop,United Kingdom,/blog/style-tips,146,273,62.64,286.23,2,265.94
+2025-07-11,instagram,cpc,desktop,Japan,/products,100,425,46.01,422.32,1,53.74
+2025-09-16,email,email,mobile,United States,/account/login,108,243,42.92,147.75,0,0.0
+2025-04-17,google,cpc,mobile,United States,/account/login,101,318,34.81,193.73,1,223.18
+2025-10-31,google,cpc,tablet,India,/products/electronics,189,646,51.36,188.35,10,3706.64
+2025-07-14,twitter,social,desktop,India,/products,80,365,40.27,179.49,4,808.7
+2025-07-18,email,email,mobile,United States,/products/home-garden,120,268,40.58,187.41,4,317.25
+2025-01-23,facebook,cpc,mobile,Australia,/about,118,415,73.28,117.88,1,44.01
+2025-12-24,facebook,social,desktop,Australia,/sale,141,407,30.21,189.41,8,1710.83
+2025-07-11,direct,(none),mobile,Brazil,/,51,106,43.14,115.0,1,70.13
+2025-10-27,instagram,cpc,tablet,United States,/checkout,30,53,25.77,581.19,9,591.27
+2025-11-17,facebook,cpc,desktop,United Kingdom,/blog,98,121,87.27,159.98,0,0.0
+2025-11-11,tiktok,cpc,desktop,France,/,93,240,39.17,136.39,2,187.36
+2025-06-24,facebook,social,desktop,Mexico,/about,141,478,69.12,152.33,1,101.05
+2025-06-22,google,cpc,tablet,Canada,/sale,100,383,41.32,181.04,4,690.92
+2025-11-03,facebook,social,mobile,Germany,/blog,53,110,80.4,55.63,0,0.0
+2025-11-23,google,cpc,desktop,Netherlands,/,130,282,48.44,251.5,2,349.12
+2025-04-07,email,email,tablet,India,/gift-cards,75,208,48.35,257.03,1,52.42
+2025-03-13,google,cpc,desktop,Sweden,/,97,176,53.58,55.99,2,163.98
+2025-05-26,facebook,cpc,mobile,Germany,/blog,95,217,78.39,131.34,0,0.0
+2025-03-24,google,cpc,desktop,UAE,/blog/buying-guides,33,57,73.29,146.61,0,0.0
+2025-08-11,direct,(none),mobile,United States,/about,192,501,41.57,287.67,1,111.88
+2025-12-11,instagram,cpc,mobile,India,/sale,94,174,50.66,110.6,3,340.91
+2025-07-14,direct,(none),tablet,Australia,/products/accessories,125,410,46.01,257.91,3,161.27
+2025-05-14,instagram,social,mobile,Canada,/products/home-garden,28,101,44.16,370.98,1,34.68
+2025-05-11,instagram,cpc,mobile,India,/contact,32,80,38.93,255.24,0,0.0
+2025-04-01,google,cpc,tablet,Italy,/products,164,678,35.17,162.32,9,547.14
+2025-03-11,google,cpc,mobile,United States,/contact,156,539,52.32,157.01,1,73.12
+2025-03-11,google,cpc,desktop,India,/blog,165,388,74.42,141.15,2,173.99
+2025-09-13,google,organic,mobile,Canada,/products/electronics,39,148,42.89,165.36,1,194.54
+2025-03-13,direct,(none),mobile,United States,/cart,74,165,29.83,403.99,24,4433.74
+2025-09-24,facebook,social,mobile,Brazil,/products/clothing,88,251,49.42,323.16,3,430.42
+2025-07-13,facebook,social,mobile,France,/products,55,125,45.32,188.87,1,107.89
+2025-10-08,direct,(none),mobile,United States,/about,196,530,36.52,331.21,2,128.92
+2025-11-12,twitter,social,desktop,Singapore,/products,76,357,45.79,181.21,2,235.68
+2025-05-06,google,organic,mobile,United States,/checkout,137,405,20.39,440.49,40,2832.71
+2025-10-04,facebook,cpc,tablet,Brazil,/new-arrivals,19,36,44.98,306.69,0,0.0
+2025-10-20,google,organic,tablet,United Kingdom,/,46,139,41.15,348.37,0,0.0
+2025-11-12,email,email,desktop,United States,/,92,256,40.59,198.35,2,292.54
+2025-06-06,google,cpc,desktop,United Kingdom,/checkout,179,333,18.1,484.17,25,1522.63
+2025-12-30,youtube,cpc,mobile,United Kingdom,/account/login,55,173,73.33,38.4,0,0.0
+2025-03-26,tiktok,cpc,mobile,Spain,/products,20,54,66.25,213.57,0,0.0
+2025-11-11,facebook,cpc,mobile,Brazil,/account/login,59,110,69.34,108.6,0,0.0
+2025-10-30,direct,(none),mobile,South Korea,/blog/buying-guides,194,381,88.73,31.29,2,115.59
+2025-08-26,pinterest,social,tablet,Netherlands,/products,34,98,32.43,192.91,1,71.03
+2025-08-19,google,organic,mobile,Singapore,/blog/buying-guides,147,332,71.51,144.82,1,75.75
+2025-04-20,instagram,cpc,desktop,Netherlands,/checkout,82,144,15.28,396.44,18,1005.82
+2025-05-03,google,cpc,tablet,United States,/products/clothing,138,593,42.88,190.77,7,840.29
+2025-02-02,google,cpc,mobile,Japan,/products/home-garden,246,834,42.06,157.83,13,1276.93
+2025-01-22,google,organic,mobile,United Kingdom,/gift-cards,176,413,62.02,119.52,0,0.0
+2025-09-24,direct,(none),desktop,India,/products/home-garden,220,395,49.65,203.68,6,473.9
+2025-03-20,google,cpc,tablet,UAE,/products/electronics,88,370,32.22,140.68,4,516.61
+2025-03-05,google,organic,desktop,United States,/,354,1338,52.82,180.55,9,1252.79
+2025-02-18,tiktok,social,mobile,India,/products/clothing,54,195,55.31,97.42,1,178.66
+2025-01-09,instagram,social,mobile,Singapore,/contact,33,131,34.3,298.67,0,0.0
+2025-04-07,instagram,social,mobile,United States,/sale,85,156,39.6,254.1,7,1018.43
+2025-10-23,google,cpc,desktop,Singapore,/products,82,347,47.1,214.47,3,380.29
+2025-04-16,facebook,cpc,desktop,Brazil,/contact,111,310,46.98,136.48,1,85.02
+2025-12-06,google,cpc,tablet,India,/products,128,316,53.34,91.3,3,249.15
+2025-02-03,direct,(none),mobile,United States,/products,224,768,36.89,122.05,8,675.31
+2025-12-04,instagram,cpc,desktop,United States,/products/accessories,38,80,53.94,226.95,1,99.09
+2025-09-28,google,organic,mobile,Australia,/products/home-garden,97,145,35.94,218.37,4,743.57
+2025-11-16,google,organic,mobile,Netherlands,/products/electronics,146,438,56.0,153.79,3,677.92
+2025-10-08,facebook,cpc,mobile,United States,/products/electronics,70,142,41.04,183.07,1,173.38
+2025-11-03,instagram,social,mobile,Australia,/products/home-garden,65,230,43.62,338.47,1,108.78
+2025-07-02,twitter,social,mobile,United States,/sale,4,7,33.04,306.82,0,0.0
+2025-06-01,instagram,cpc,mobile,United States,/,66,244,54.78,185.17,1,35.63
+2025-09-30,google,cpc,mobile,Brazil,/products,116,269,53.38,173.64,6,1458.07
+2025-10-18,google,cpc,mobile,Germany,/blog/buying-guides,90,138,82.09,81.8,1,105.19
+2025-12-22,google,organic,mobile,Australia,/checkout,153,339,31.56,360.19,25,4558.66
+2025-05-22,referral,referral,mobile,Brazil,/blog,4,9,60.17,179.39,0,0.0
+2025-09-04,tiktok,social,mobile,Italy,/sale,116,349,58.28,125.6,4,307.7
+2025-10-04,instagram,cpc,desktop,Brazil,/,82,200,45.87,249.8,0,0.0
+2025-05-14,linkedin,cpc,mobile,United Kingdom,/products/electronics,67,189,41.93,375.33,3,393.4
+2025-10-23,facebook,cpc,desktop,United States,/products/clothing,56,213,45.63,390.86,2,247.83
+2025-02-01,google,organic,tablet,Spain,/products,41,191,49.99,440.36,1,133.99
+2025-04-10,facebook,cpc,desktop,United States,/products,19,60,53.28,178.89,0,0.0
+2025-01-11,google,cpc,desktop,United States,/new-arrivals,140,482,33.29,305.51,3,358.94
+2025-01-22,google,organic,desktop,United Kingdom,/products/home-garden,81,296,46.72,236.67,4,815.46
+2025-02-25,facebook,social,desktop,India,/blog/style-tips,99,136,81.96,71.28,1,59.18
+2025-04-21,google,cpc,mobile,Canada,/products/accessories,111,368,52.51,146.57,5,131.06
+2025-03-10,facebook,social,tablet,United States,/products/electronics,24,116,52.84,134.26,0,0.0
+2025-07-28,email,email,mobile,United States,/blog/style-tips,32,52,76.84,31.44,0,0.0
+2025-09-12,google,cpc,desktop,Canada,/account/login,219,668,38.55,298.02,1,47.45
+2025-03-05,youtube,cpc,mobile,United States,/products,68,233,49.69,187.85,3,349.17
+2025-06-21,facebook,cpc,mobile,South Korea,/new-arrivals,49,123,71.39,53.75,0,0.0
+2025-07-22,facebook,social,mobile,Australia,/,160,247,51.85,108.59,4,189.37
+2025-06-14,tiktok,social,mobile,United States,/products,48,103,50.81,163.18,1,43.1
+2025-09-26,email,email,desktop,United States,/products,6,29,38.57,433.73,0,0.0
+2025-07-28,google,organic,desktop,Germany,/,248,383,47.68,245.21,2,371.81
+2025-08-20,referral,referral,mobile,Canada,/products/accessories,54,184,44.52,305.2,2,201.39
+2025-08-22,google,cpc,mobile,Canada,/products/electronics,173,840,40.67,268.53,9,1278.24
+2025-10-14,tiktok,social,mobile,Australia,/gift-cards,22,54,47.18,210.5,0,0.0
+2025-06-08,direct,(none),desktop,United States,/sale,292,1131,47.43,308.99,23,4079.41
+2025-09-04,email,email,desktop,Australia,/,171,651,56.08,109.8,2,361.61
+2025-01-21,youtube,social,mobile,United States,/,84,208,38.79,290.81,2,134.32
+2025-06-21,email,email,mobile,United States,/products/home-garden,76,129,36.78,232.88,4,583.34
+2025-04-23,direct,(none),mobile,India,/products/clothing,110,273,43.78,410.93,4,383.15
+2025-08-31,pinterest,social,tablet,Canada,/checkout,9,23,24.99,279.73,1,117.98
+2025-06-10,facebook,cpc,mobile,Mexico,/products/electronics,144,688,48.73,137.48,3,611.27
+2025-06-12,google,cpc,desktop,UAE,/products/electronics,67,313,37.68,323.89,2,450.58
+2025-02-18,facebook,social,tablet,United States,/products,31,99,63.1,174.58,0,0.0
+2025-03-24,direct,(none),tablet,Canada,/blog/style-tips,170,246,85.55,130.51,2,228.41
+2025-04-29,youtube,social,desktop,Netherlands,/,51,149,53.47,155.42,1,130.32
+2025-03-02,instagram,social,mobile,South Korea,/products,69,299,53.27,147.52,2,137.27
+2025-03-23,google,cpc,desktop,Germany,/,261,839,38.76,262.83,10,1275.38
+2025-05-28,email,email,tablet,United States,/cart,13,38,22.28,656.31,3,487.01
+2025-11-09,instagram,social,desktop,United States,/products/clothing,69,305,47.38,218.32,3,274.62
+2025-12-03,google,cpc,mobile,United Kingdom,/,36,113,54.23,178.55,0,0.0
+2025-09-12,bing,organic,desktop,United States,/products/home-garden,27,91,43.3,129.52,1,165.36
+2025-12-23,google,organic,desktop,Spain,/blog,119,194,56.15,117.29,0,0.0
+2025-07-11,google,organic,tablet,United Kingdom,/products/accessories,45,107,39.63,167.9,1,70.72
+2025-04-10,instagram,social,mobile,United States,/,34,79,52.74,75.15,0,0.0
+2025-07-26,tiktok,social,desktop,United States,/products/home-garden,15,59,48.35,421.33,0,0.0
+2025-07-17,tiktok,cpc,mobile,United Kingdom,/products/clothing,36,96,53.12,188.14,0,0.0
+2025-09-04,direct,(none),mobile,Canada,/new-arrivals,84,133,66.38,98.79,1,76.29
+2025-02-24,google,organic,mobile,Spain,/blog/buying-guides,196,450,65.85,90.08,1,181.85
+2025-02-25,google,organic,mobile,United Kingdom,/products/clothing,145,702,48.68,322.62,4,290.33
+2025-03-25,linkedin,cpc,desktop,Mexico,/blog,49,79,70.19,89.47,0,0.0
+2025-03-27,google,cpc,mobile,United Kingdom,/blog,148,299,71.11,151.76,1,102.8
+2025-03-02,tiktok,cpc,tablet,United States,/checkout,8,12,28.12,638.45,2,507.78
+2025-06-12,google,organic,mobile,India,/products/home-garden,152,508,40.24,309.08,7,755.23
+2025-05-30,direct,(none),desktop,United States,/about,247,499,68.35,170.81,1,177.65
+2025-03-10,google,organic,mobile,Germany,/contact,170,384,37.21,122.46,1,83.42
+2025-08-26,facebook,social,mobile,India,/products/home-garden,121,235,46.58,283.73,2,130.69
+2025-03-14,direct,(none),mobile,Germany,/products,110,237,53.8,94.43,2,219.75
+2025-10-17,direct,(none),tablet,Mexico,/products,49,182,47.85,447.21,1,164.27
+2025-11-24,facebook,social,desktop,United States,/,108,307,62.09,158.72,1,162.97
+2025-03-24,email,email,mobile,United States,/products,132,506,38.3,388.16,3,138.28
+2025-08-28,twitter,social,desktop,United States,/new-arrivals,56,216,50.76,54.21,1,118.79
+2025-07-06,facebook,social,desktop,Canada,/,105,370,51.66,115.76,2,417.54
+2025-12-08,instagram,social,mobile,Canada,/checkout,28,42,23.28,597.05,5,732.46
+2025-02-17,google,organic,desktop,United States,/checkout,201,308,24.56,559.24,53,2070.37
+2025-11-17,instagram,cpc,desktop,Canada,/products,23,71,50.58,247.55,0,0.0
+2025-07-14,email,email,desktop,France,/,187,605,35.43,342.22,3,276.65
+2025-06-07,email,email,mobile,United States,/checkout,11,18,18.57,511.19,2,313.8
+2025-02-13,facebook,social,mobile,United States,/,190,713,54.02,146.31,2,234.0
+2025-03-05,google,cpc,tablet,United Kingdom,/products/clothing,104,340,47.31,354.81,2,348.67
+2025-03-12,email,email,mobile,United States,/,49,136,41.31,238.46,0,0.0
+2025-02-16,instagram,cpc,desktop,Canada,/products/home-garden,55,164,32.7,129.64,2,133.79
+2025-12-31,google,organic,tablet,Japan,/products,80,278,41.24,128.41,3,501.73
+2025-09-12,google,organic,desktop,United Kingdom,/gift-cards,168,597,66.78,88.13,1,52.27
+2025-10-27,google,organic,desktop,Australia,/products/clothing,28,89,37.77,328.09,1,143.12
+2025-03-05,pinterest,social,mobile,Germany,/products/accessories,70,239,54.77,204.36,2,108.46
+2025-06-12,email,email,mobile,Germany,/,110,329,62.95,123.92,1,109.4
+2025-03-03,email,email,desktop,France,/,35,135,49.28,307.73,1,91.53
+2025-09-21,direct,(none),desktop,Mexico,/gift-cards,195,639,66.44,114.62,2,122.34
+2025-09-21,instagram,social,mobile,United Kingdom,/about,83,291,57.49,190.48,1,121.58
+2025-12-17,bing,cpc,tablet,Italy,/,84,279,53.58,126.23,2,549.54
+2025-05-14,facebook,cpc,mobile,United States,/checkout,138,313,35.09,142.63,41,3368.69
+2025-12-20,direct,(none),mobile,United Kingdom,/,224,786,48.13,251.19,4,667.13
+2025-11-10,facebook,social,mobile,United Kingdom,/,58,101,68.7,110.99,0,0.0
+2025-03-06,google,cpc,tablet,Brazil,/products,146,597,32.9,227.7,10,1300.76
+2025-12-05,twitter,social,tablet,Spain,/new-arrivals,16,43,47.31,162.16,0,0.0
+2025-06-14,direct,(none),mobile,Brazil,/new-arrivals,149,327,44.66,124.34,2,64.4
+2025-01-15,email,email,mobile,United States,/blog,21,46,66.91,205.1,0,0.0
+2025-07-25,instagram,social,mobile,United States,/products,16,69,51.24,242.74,0,0.0
+2025-10-03,direct,(none),desktop,Canada,/new-arrivals,156,455,57.55,99.1,3,490.14
+2025-03-11,twitter,social,mobile,Australia,/products/clothing,47,128,54.41,148.65,1,82.83
+2025-10-12,email,email,mobile,United States,/account/login,30,83,43.89,221.38,0,0.0
+2025-11-30,direct,(none),mobile,UAE,/products,85,404,50.16,230.14,2,188.23
+2025-03-24,google,cpc,mobile,Spain,/products/clothing,97,350,47.08,394.99,3,274.85
+2025-07-27,youtube,social,desktop,United States,/products/electronics,34,108,45.21,148.41,1,91.56
+2025-03-31,google,organic,tablet,Brazil,/products/electronics,187,742,34.99,120.17,6,896.54
+2025-01-31,google,cpc,mobile,India,/products/home-garden,133,435,38.69,344.09,5,327.25
+2025-03-26,direct,(none),mobile,France,/cart,62,142,34.11,297.24,12,1914.69
+2025-05-10,facebook,social,mobile,Australia,/products/electronics,99,282,61.1,82.21,3,1232.88
+2025-09-09,bing,organic,mobile,Italy,/products/electronics,27,73,51.01,74.28,0,0.0
+2025-07-14,bing,organic,tablet,United Kingdom,/,78,282,46.17,182.24,1,51.42
+2025-04-28,facebook,social,desktop,United States,/sale,149,227,53.31,127.21,9,1035.47
+2025-05-14,google,organic,desktop,United States,/products/home-garden,171,514,47.61,135.67,8,1425.62
+2025-11-15,direct,(none),tablet,Canada,/blog,25,39,71.84,46.79,0,0.0
+2025-05-10,facebook,cpc,desktop,Spain,/gift-cards,113,218,38.51,156.6,1,51.91
+2025-02-22,google,organic,tablet,Germany,/products/clothing,245,1090,47.13,254.93,10,574.5
+2025-01-16,instagram,cpc,desktop,United States,/products/home-garden,27,94,52.93,183.29,0,0.0
+2025-11-25,tiktok,social,desktop,United States,/blog,80,128,88.37,35.76,0,0.0
+2025-01-09,instagram,cpc,tablet,United States,/blog/buying-guides,45,109,69.28,210.77,0,0.0
+2025-12-09,facebook,social,mobile,United States,/sale,117,382,60.9,117.05,3,380.98
+2025-11-13,instagram,social,mobile,Canada,/,86,248,57.4,108.26,1,29.95
+2025-08-10,direct,(none),mobile,Sweden,/sale,282,679,42.51,119.38,17,1800.86
+2025-10-20,facebook,cpc,tablet,Brazil,/products/electronics,85,417,47.09,269.93,1,120.62
+2025-11-27,direct,(none),mobile,France,/products/electronics,121,338,48.99,132.37,4,2007.17
+2025-02-23,email,email,desktop,United Kingdom,/blog/style-tips,88,163,72.34,149.62,0,0.0
+2025-01-26,google,cpc,mobile,Australia,/products,23,77,38.79,165.91,1,212.67
+2025-01-03,google,cpc,desktop,South Korea,/blog/buying-guides,56,119,59.09,170.61,1,100.32
+2025-01-31,email,email,mobile,Canada,/account/login,50,180,67.87,62.93,0,0.0
+2025-01-23,twitter,social,tablet,Spain,/products/clothing,73,175,44.18,297.51,2,409.04
+2025-09-16,direct,(none),desktop,United Kingdom,/products,229,779,44.33,231.34,6,1464.79
+2025-03-14,referral,referral,desktop,Japan,/,10,18,51.6,152.69,0,0.0
+2025-06-01,google,cpc,mobile,United States,/blog,96,223,74.52,90.64,0,0.0
+2025-10-08,google,cpc,tablet,Italy,/checkout,59,136,22.81,677.36,20,1103.29
+2025-12-25,facebook,cpc,desktop,Germany,/cart,31,68,28.36,379.19,8,935.08
+2025-05-18,bing,organic,desktop,Sweden,/cart,17,48,33.0,444.44,5,791.13
+2025-04-04,linkedin,cpc,tablet,Germany,/new-arrivals,43,160,45.47,308.69,0,0.0
+2025-08-15,bing,organic,mobile,Canada,/checkout,76,190,37.93,200.69,13,1687.06
+2025-05-26,google,cpc,mobile,Germany,/,218,662,62.43,86.54,3,120.29
+2025-09-07,direct,(none),desktop,United Kingdom,/products/electronics,23,72,36.57,453.03,0,0.0
+2025-12-22,bing,organic,desktop,Canada,/products,83,411,30.51,284.93,4,224.16
+2025-09-10,google,cpc,mobile,United States,/products/electronics,37,124,49.06,324.32,0,0.0
+2025-06-19,youtube,social,mobile,Brazil,/products/accessories,54,194,40.66,292.52,1,34.43
+2025-03-01,google,cpc,mobile,Brazil,/sale,119,278,51.14,134.39,9,816.72
+2025-08-03,bing,organic,desktop,Spain,/,56,119,57.25,68.91,1,79.55
+2025-03-24,google,cpc,mobile,United States,/new-arrivals,47,141,58.68,128.66,0,0.0
+2025-09-08,twitter,social,desktop,India,/blog,67,127,71.52,154.28,0,0.0
+2025-08-29,google,cpc,mobile,Canada,/,302,709,53.61,82.39,7,1569.9
+2025-01-28,direct,(none),mobile,France,/,72,218,55.99,149.37,0,0.0
+2025-05-10,google,cpc,mobile,United States,/products,246,1044,36.43,243.31,5,198.21
+2025-12-23,google,organic,mobile,India,/products/electronics,188,869,50.11,78.51,4,692.17
+2025-11-01,google,cpc,mobile,United Kingdom,/cart,166,382,18.51,542.02,64,10164.1
+2025-03-12,pinterest,social,tablet,Canada,/products,20,46,45.6,392.9,0,0.0
+2025-12-18,direct,(none),mobile,United States,/products,178,676,39.4,182.27,10,1951.53
+2025-12-20,google,organic,desktop,United Kingdom,/sale,149,322,44.46,272.46,13,2718.07
+2025-05-19,facebook,social,desktop,India,/account/login,110,242,37.22,233.87,2,403.79
+2025-06-06,instagram,cpc,mobile,United Kingdom,/,95,214,43.51,317.53,1,105.31
+2025-10-29,referral,referral,mobile,United States,/blog/buying-guides,7,17,78.85,172.97,0,0.0
+2025-06-04,email,email,mobile,Japan,/products/clothing,61,242,38.24,139.07,4,393.07
+2025-10-09,facebook,social,mobile,United States,/products/electronics,50,164,58.87,169.2,1,180.71
+2025-11-28,pinterest,social,desktop,United Kingdom,/products,18,60,44.43,209.3,0,0.0
+2025-02-27,google,organic,desktop,United States,/blog,206,364,55.74,139.11,4,766.71
+2025-04-06,facebook,social,desktop,United States,/products/electronics,79,293,52.54,223.6,2,149.75
+2025-07-13,direct,(none),desktop,India,/products/electronics,178,663,42.12,159.94,7,2741.45
+2025-04-27,bing,organic,tablet,Germany,/,46,123,60.02,83.83,0,0.0
+2025-08-07,google,cpc,tablet,India,/,225,363,52.75,125.85,3,222.94
+2025-02-21,facebook,social,mobile,Singapore,/sale,40,109,53.34,88.74,1,68.87
+2025-05-15,google,organic,tablet,Singapore,/gift-cards,46,178,68.8,163.16,0,0.0
+2025-06-27,direct,(none),desktop,Australia,/new-arrivals,76,124,37.32,348.23,1,50.14
+2025-07-19,google,cpc,desktop,India,/blog/buying-guides,249,470,75.51,39.42,2,515.68
+2025-12-01,direct,(none),mobile,Germany,/products,54,173,54.27,216.4,1,64.03
+2025-09-01,google,cpc,mobile,United States,/,117,461,42.0,182.49,2,295.9
+2025-04-19,direct,(none),desktop,United Kingdom,/,222,473,38.96,255.69,6,362.48
+2025-08-09,linkedin,cpc,mobile,Canada,/products/clothing,5,18,38.05,248.36,0,0.0
+2025-04-05,google,cpc,mobile,Brazil,/products/clothing,188,701,50.14,110.51,4,528.69
+2025-11-19,email,email,mobile,United States,/products/home-garden,90,175,33.63,413.76,4,1024.13
+2025-12-31,google,organic,mobile,Canada,/products/electronics,149,595,44.31,451.74,3,532.78
+2025-06-19,google,cpc,mobile,United Kingdom,/products,19,71,40.52,242.84,1,107.79
+2025-07-14,google,organic,mobile,United Kingdom,/products/clothing,55,170,47.08,241.86,0,0.0
+2025-05-29,pinterest,social,desktop,United Kingdom,/products,54,265,51.87,109.44,2,361.27
+2025-03-04,facebook,social,desktop,France,/products,80,228,41.2,391.49,3,192.33
+2025-03-07,direct,(none),desktop,United States,/products/accessories,196,549,36.74,138.79,10,555.24
+2025-07-31,facebook,social,desktop,United States,/blog,60,95,84.74,119.08,0,0.0
+2025-01-15,google,cpc,desktop,United States,/blog,228,372,65.69,144.88,1,51.98
+2025-08-09,referral,referral,tablet,Germany,/checkout,34,86,21.17,329.23,11,1273.67
+2025-05-16,facebook,social,mobile,United Kingdom,/sale,144,465,47.16,297.87,11,1783.02
+2025-05-27,google,cpc,mobile,United States,/products,24,59,53.25,94.19,1,91.04
+2025-06-22,twitter,social,mobile,United States,/gift-cards,80,278,32.44,243.4,0,0.0
+2025-04-15,youtube,social,mobile,United States,/products/electronics,57,125,50.47,209.52,2,285.77
+2025-06-11,google,cpc,mobile,United States,/products/electronics,30,144,40.1,349.98,0,0.0
+2025-03-09,google,cpc,mobile,United States,/account/login,217,727,75.06,91.77,3,142.23
+2025-07-31,pinterest,social,desktop,Canada,/new-arrivals,20,61,49.81,203.48,0,0.0
+2025-11-04,pinterest,social,tablet,United States,/products/electronics,70,187,43.59,171.59,3,412.23
+2025-12-19,facebook,social,desktop,United States,/products,49,169,47.9,166.95,0,0.0
+2025-01-25,google,cpc,tablet,United States,/new-arrivals,165,553,34.83,118.48,7,995.65
+2025-05-09,bing,organic,desktop,France,/cart,15,26,24.84,361.5,3,148.7
+2025-07-12,google,cpc,mobile,Japan,/products/accessories,227,884,50.51,110.49,5,391.24
+2025-06-19,google,cpc,mobile,United States,/contact,184,449,53.7,181.24,1,140.34
+2025-04-04,facebook,social,desktop,United States,/contact,107,209,71.7,36.0,0,0.0
+2025-03-20,google,organic,tablet,United Kingdom,/,48,116,41.13,180.65,2,172.36
+2025-06-11,twitter,social,mobile,United States,/sale,27,52,37.47,207.87,0,0.0
+2025-12-06,google,cpc,mobile,Australia,/products,62,258,48.86,330.03,1,59.16
+2025-04-01,youtube,social,tablet,United States,/,49,185,45.62,204.29,0,0.0
+2025-07-25,google,organic,mobile,Canada,/products/home-garden,152,432,59.72,168.09,4,600.12
+2025-06-10,instagram,cpc,desktop,United States,/contact,91,235,35.17,145.07,1,147.94
+2025-03-16,google,organic,mobile,United Kingdom,/,68,192,42.75,329.26,2,359.4
+2025-08-17,google,cpc,desktop,Canada,/sale,266,740,43.38,154.84,17,2529.16
+2025-01-01,pinterest,social,tablet,Netherlands,/sale,102,168,40.21,289.07,9,1889.73
+2025-09-05,facebook,social,mobile,United Kingdom,/,126,332,59.03,78.48,3,426.1
+2025-02-20,bing,organic,mobile,United States,/new-arrivals,11,25,72.46,60.61,0,0.0
+2025-09-10,facebook,social,mobile,France,/new-arrivals,51,191,58.75,165.55,1,110.74
+2025-07-29,google,cpc,desktop,United Kingdom,/products/accessories,241,510,38.75,313.38,13,964.94
+2025-03-25,facebook,cpc,desktop,Australia,/sale,191,563,41.89,254.34,11,2150.86
+2025-12-18,direct,(none),mobile,United States,/products/clothing,215,755,43.24,296.14,5,763.33
+2025-01-15,google,cpc,mobile,Germany,/sale,271,413,33.51,199.62,26,2955.69
+2025-01-08,google,cpc,desktop,Mexico,/,31,105,49.8,249.11,0,0.0
+2025-07-03,facebook,cpc,desktop,Brazil,/,227,507,42.86,328.07,6,730.39
+2025-07-10,linkedin,social,mobile,United States,/products,33,79,35.02,429.3,1,151.61
+2025-06-04,pinterest,social,mobile,Brazil,/,60,155,46.59,334.74,0,0.0
+2025-11-08,google,organic,mobile,Germany,/sale,236,648,38.88,181.42,20,1904.57
+2025-08-30,google,cpc,mobile,Singapore,/products/clothing,207,582,52.76,187.66,5,595.7
+2025-03-01,referral,referral,mobile,Germany,/products/clothing,8,24,53.48,78.9,0,0.0
+2025-08-30,google,cpc,desktop,United Kingdom,/,342,1139,54.74,103.46,6,723.27
+2025-10-01,google,organic,mobile,United States,/,219,780,52.75,126.95,5,743.92
+2025-05-27,email,email,mobile,Australia,/products,118,480,53.64,112.82,5,609.93
+2025-07-15,instagram,cpc,mobile,United Kingdom,/,114,452,57.89,88.54,1,126.18
+2025-06-24,google,cpc,desktop,Brazil,/new-arrivals,29,78,53.1,85.09,1,83.15
+2025-10-04,direct,(none),tablet,United States,/products,198,953,39.94,352.36,8,1041.92
+2025-09-23,twitter,social,mobile,United States,/blog,60,129,87.3,134.61,0,0.0
+2025-11-24,direct,(none),tablet,India,/checkout,145,282,36.13,419.09,32,6221.95
+2025-08-06,pinterest,social,mobile,Brazil,/,57,162,58.89,175.42,0,0.0
+2025-03-06,bing,organic,desktop,United States,/products/accessories,69,146,33.14,249.25,3,127.72
+2025-12-20,instagram,social,desktop,France,/,13,42,36.74,274.29,0,0.0
+2025-09-12,google,cpc,mobile,India,/products,140,582,39.55,126.84,4,837.48
+2025-05-30,instagram,social,mobile,United Kingdom,/products/electronics,33,123,44.09,228.85,1,333.57
+2025-09-18,pinterest,social,mobile,India,/about,70,209,74.47,54.31,0,0.0
+2025-04-01,instagram,cpc,desktop,United States,/blog/buying-guides,10,13,68.85,186.12,0,0.0
+2025-11-22,pinterest,social,desktop,United States,/products/electronics,14,56,33.38,116.64,0,0.0
+2025-08-05,google,cpc,desktop,United States,/products,117,498,37.92,128.96,6,850.88
+2025-10-19,google,cpc,desktop,Netherlands,/checkout,142,398,22.01,430.88,31,3488.14
+2025-05-09,google,cpc,mobile,United States,/cart,59,133,25.48,440.49,22,3792.77
+2025-02-08,google,cpc,desktop,United Kingdom,/account/login,51,145,48.62,283.84,0,0.0
+2025-05-11,youtube,cpc,mobile,United States,/,91,317,40.68,268.36,1,59.03
+2025-11-15,google,organic,mobile,Canada,/,72,110,50.83,189.5,1,127.93
+2025-07-20,linkedin,cpc,desktop,United States,/products/electronics,62,232,41.62,121.35,1,261.43
+2025-01-07,google,cpc,mobile,India,/,226,429,52.04,126.4,7,900.47
+2025-02-27,referral,referral,desktop,Canada,/gift-cards,9,13,40.27,113.45,0,0.0
+2025-04-26,twitter,social,desktop,South Korea,/,59,90,40.37,288.83,0,0.0
+2025-12-07,twitter,social,mobile,Japan,/blog/buying-guides,61,143,60.38,190.76,0,0.0
+2025-03-08,instagram,social,desktop,Germany,/products,7,28,38.62,296.59,0,0.0
+2025-03-09,google,cpc,desktop,United Kingdom,/checkout,283,496,32.62,459.52,107,8986.98
+2025-01-21,google,cpc,desktop,UAE,/products/home-garden,75,279,36.11,417.82,1,188.36
+2025-12-22,google,cpc,mobile,Canada,/blog/buying-guides,14,20,82.48,67.89,0,0.0
+2025-06-14,facebook,social,desktop,United States,/products/accessories,111,207,34.29,376.39,5,313.58
+2025-11-02,pinterest,social,tablet,United States,/cart,19,29,34.74,500.33,5,536.04
+2025-08-21,google,cpc,mobile,Germany,/gift-cards,45,129,47.48,334.57,0,0.0
+2025-06-17,facebook,cpc,mobile,Spain,/products/electronics,20,67,38.04,302.1,0,0.0
+2025-01-16,google,cpc,tablet,United States,/cart,198,591,17.55,800.33,55,9628.67
+2025-07-29,youtube,cpc,desktop,Netherlands,/blog/buying-guides,39,88,72.35,68.21,0,0.0
+2025-02-25,email,email,desktop,India,/products,35,160,37.69,270.7,1,31.27
+2025-11-23,facebook,social,desktop,France,/,55,177,53.6,150.59,1,178.27
+2025-02-11,instagram,cpc,mobile,Netherlands,/products/electronics,31,93,42.69,161.97,1,249.3
+2025-01-12,referral,referral,mobile,Brazil,/products,13,57,37.19,230.53,0,0.0
+2025-04-06,google,organic,mobile,United Kingdom,/products,118,237,44.82,386.62,7,364.05
+2025-02-15,email,email,tablet,United States,/cart,34,63,26.13,644.49,5,1074.61
+2025-11-12,referral,referral,desktop,United States,/products/accessories,42,129,38.22,116.29,1,36.56
+2025-09-29,google,organic,mobile,Mexico,/products/home-garden,143,480,53.88,95.23,4,714.19
+2025-03-08,linkedin,cpc,mobile,India,/,33,118,61.2,185.44,0,0.0
+2025-05-27,instagram,cpc,desktop,India,/account/login,3,6,64.73,165.2,0,0.0
+2025-07-22,tiktok,social,tablet,United States,/products/accessories,80,253,45.34,243.14,2,46.99
+2025-10-23,youtube,cpc,desktop,South Korea,/checkout,11,28,32.89,256.66,3,298.65
+2025-11-29,instagram,cpc,tablet,United States,/about,82,233,40.16,173.21,0,0.0
+2025-01-13,google,organic,desktop,Germany,/blog/buying-guides,104,131,82.35,138.46,1,139.73
+2025-05-06,google,cpc,desktop,United States,/products/home-garden,9,31,36.9,230.54,0,0.0
