@@ -132,4 +132,4 @@ They are unable to determine:
 
 ---
 
-Built with Python · Analysed with Pandas & Seaborn · Structured for portfolio use
+Built with Python · Analysed with Pandas & Seaborn 
